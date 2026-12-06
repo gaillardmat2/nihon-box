@@ -1,12 +1,54 @@
 {
-  "date": "2026-12-05",
-  "maj": "2026-12-05T06:55:00+01:00",
+  "date": "2026-12-06",
+  "maj": "2026-12-06T06:55:00+01:00",
   "actus": [
-    {"emoji": "🖌️", "categorie": "Culture", "titre": "La calligraphie japonaise entre au patrimoine de l'UNESCO", "resume": "Le shodō, art de l'écriture au pinceau arrivé au Japon avec la copie des sutras bouddhiques, a été inscrit au patrimoine culturel immatériel. C'est la 24e inscription du Japon, deux ans après le saké.", "source": "The Standard (AFP)", "url": "https://www.thestandard.com.hk/world/article/350140/UNESCO-adds-Japanese-calligraphy-to-heritage-list"},
-    {"emoji": "🧳", "categorie": "Société", "titre": "Moins de voyageurs pour les fêtes, mais un budget record", "resume": "Selon JTB, 38,08 millions de Japonais partiront en voyage intérieur entre le 20 décembre et le 5 janvier, soit 2 % de moins qu'un an plus tôt. Une première baisse en six ans, mais la dépense moyenne grimpe à 45 000 yens.", "source": "Nippon.com (Jiji)", "url": "https://www.nippon.com/en/articles/-/58369"},
-    {"emoji": "🐭", "categorie": "Science", "titre": "L'hibernation artificielle modifie le microbiote intestinal", "resume": "Des chercheurs japonais ont observé chez des souris que le refroidissement lié à une hibernation induite transforme la flore intestinale, un point à surveiller avant tout usage médical de cette technique.", "source": "Japan.co.jp", "url": "https://japan.co.jp/e/news-2026-12-05.html"},
-    {"emoji": "🤾‍♀️", "categorie": "Sport", "titre": "Handball : les Japonaises qualifiées pour le Mondial 2027", "resume": "Avec six victoires au championnat d'Asie disputé à Almaty, l'équipe féminine japonaise s'est hissée en finale et a décroché son billet pour le Mondial 2027 en Hongrie.", "source": "Japan.co.jp", "url": "https://japan.co.jp/e/news-2026-12-04.html"},
-    {"emoji": "💙", "categorie": "Tourisme", "titre": "Shibuya s'illumine en bleu pour Noël", "resume": "Du 11 au 27 décembre, environ 500 000 LED bleues habilleront le chemin de Shibuya jusqu'au parc Yoyogi, avec un marché de Noël et une nouvelle installation baptisée « The Blue Tree ». L'accès est gratuit.", "source": "Japan Web Magazine", "url": "https://japanwebmagazine.substack.com/p/tokyo-this-week-8-events-worth-your"},
-    {"emoji": "🏭", "categorie": "Économie", "titre": "Fujifilm achève une grande usine de semi-conducteurs à Taïwan", "resume": "Le groupe a terminé son nouveau site de Hsinchu, plus de 25 000 m², qui double la taille de sa production taïwanaise de matériaux pour puces. Le démarrage est prévu en avril 2027.", "source": "Japan.co.jp", "url": "https://japan.co.jp/e/reports/briefs-2026-12-05.html"}
+    {
+      "emoji": "⚽",
+      "categorie": "Sport",
+      "titre": "Le Vissel Kobe en huitièmes de la Ligue des champions d'Asie",
+      "resume": "Les Kobéens ont battu les Australiens des Newcastle Jets 1-0 grâce à un but de Yuta Goke juste avant la pause, et se qualifient pour les huitièmes de finale de l'AFC Champions League.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/vissel-kobe-newcastle-jets-afc-champions-league-victory-2026.html"
+    },
+    {
+      "emoji": "🖼️",
+      "categorie": "Culture",
+      "titre": "Kyoto célèbre le peintre Ike no Taiga, 250 ans après sa mort",
+      "resume": "Le Musée de Kyoto consacre depuis le 5 décembre une exposition à ce maître de la peinture lettrée de l'époque d'Edo, à voir jusqu'au 14 février 2027.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-05.html"
+    },
+    {
+      "emoji": "🗿",
+      "categorie": "Insolite",
+      "titre": "Awaji : le terrain de l'ex-statue géante de Kannon aux enchères",
+      "resume": "L'État doit annoncer le 7 décembre la vente aux enchères d'environ 20 000 m² sur l'île d'Awaji, là où se dressait une immense statue de Kannon démolie en 2023. Aucun acheteur n'est encore connu.",
+      "source": "Japan.co.jp (Kobe Shimbun)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-06.html"
+    },
+    {
+      "emoji": "🌋",
+      "categorie": "Science",
+      "titre": "Le mystère de la pierre ponce noire de Fukutoku-Oka-no-Ba",
+      "resume": "Des expériences sur la ponce rejetée par l'éruption sous-marine de 2021 suggèrent que le magma séjournait à faible profondeur, ce qui remet en cause une explication avancée jusqu'ici.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-fukutoku-oka-no-ba-black-pumice-volcanic-eruption-discovery-2026.html"
+    },
+    {
+      "emoji": "🏯",
+      "categorie": "Tourisme",
+      "titre": "Un « hôtel éclaté » sur la péninsule de Miura",
+      "resume": "Le Kanagawa relie maisons de port rénovées, un temple bouddhique et des rizières en terrasses pour offrir une expérience d'hôtel répartie dans tout un territoire. Une foire de présentation est prévue le 15 décembre.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/kanagawa-miura-peninsula-distributed-hotel-regional-tourism-2026.html"
+    },
+    {
+      "emoji": "🍵",
+      "categorie": "Économie",
+      "titre": "Un thé au jasmin d'Okinawa pour reconstruire le château de Shuri",
+      "resume": "Le torréfacteur UCC lance une édition limitée de thé au jasmin d'Okinawa : 1,50 yen par bouteille vendue sera reversé à la restauration du château de Shuri.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/kobe-ucc-okinawa-sanpin-tea-shuri-castle-restoration-2026.html"
+    }
   ]
 }
