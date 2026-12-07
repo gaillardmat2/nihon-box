@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-06",
-  "maj": "2026-12-06T06:55:00+01:00",
+  "date": "2026-12-07",
+  "maj": "2026-12-07T06:45:00+01:00",
   "actus": [
     {
-      "emoji": "⚽",
+      "emoji": "🥋",
       "categorie": "Sport",
-      "titre": "Le Vissel Kobe en huitièmes de la Ligue des champions d'Asie",
-      "resume": "Les Kobéens ont battu les Australiens des Newcastle Jets 1-0 grâce à un but de Yuta Goke juste avant la pause, et se qualifient pour les huitièmes de finale de l'AFC Champions League.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/vissel-kobe-newcastle-jets-afc-champions-league-victory-2026.html"
+      "titre": "Grand Chelem de Tokyo : 12 titres pour les judokas japonais",
+      "resume": "Le Japon a dominé son Grand Chelem à domicile, clos dimanche, avec 12 médailles d'or, dont celles de Yuhei Oino (-81 kg) et du champion du monde Ryuga Tanaka (-73 kg). La Française Madeleine Malonga repart avec l'argent en -78 kg.",
+      "source": "Fédération internationale de judo",
+      "url": "https://ijf.org/news/tokyo-brings-the-grand-slam-season-to-a-close"
     },
     {
-      "emoji": "🖼️",
+      "emoji": "🖌️",
       "categorie": "Culture",
-      "titre": "Kyoto célèbre le peintre Ike no Taiga, 250 ans après sa mort",
-      "resume": "Le Musée de Kyoto consacre depuis le 5 décembre une exposition à ce maître de la peinture lettrée de l'époque d'Edo, à voir jusqu'au 14 février 2027.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-05.html"
+      "titre": "L'encrier de Tezuka ferme, à la veille du sacre du shodo",
+      "resume": "Kaimei, pionnier de l'encre liquide pour la calligraphie, utilisée notamment par Osamu Tezuka, cesse son activité après 128 ans. Ses produits survivront chez Astram (Pentel), alors que le shodo vient d'entrer au patrimoine immatériel de l'UNESCO.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151624.php"
     },
     {
-      "emoji": "🗿",
+      "emoji": "🍚",
       "categorie": "Insolite",
-      "titre": "Awaji : le terrain de l'ex-statue géante de Kannon aux enchères",
-      "resume": "L'État doit annoncer le 7 décembre la vente aux enchères d'environ 20 000 m² sur l'île d'Awaji, là où se dressait une immense statue de Kannon démolie en 2023. Aucun acheteur n'est encore connu.",
-      "source": "Japan.co.jp (Kobe Shimbun)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-06.html"
+      "titre": "La fête Nenneko et sa prêtresse au plateau de riz",
+      "resume": "À Kushimoto (Wakayama), le sanctuaire Konoha a célébré le 6 décembre sa fête séculaire pour la santé des enfants : une miko ouvre la procession, portant sur la tête un récipient rempli de riz, de mochi et de branches de sakaki.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151641.php"
     },
     {
-      "emoji": "🌋",
+      "emoji": "🗑️",
+      "categorie": "Société",
+      "titre": "Plus de poubelles sur 280 aires d'autoroute",
+      "resume": "Face aux dépôts sauvages, les sociétés d'autoroutes retireront dès janvier 2027 les poubelles d'environ 280 aires sans commerces. Près de 63 % des 20 000 tonnes de déchets collectés chaque année viennent de l'extérieur.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151625.php"
+    },
+    {
+      "emoji": "🎮",
+      "categorie": "Culture",
+      "titre": "Capcom s'expose au musée d'art Sagawa, à Shiga",
+      "resume": "Le musée d'art Sagawa ouvre le 8 décembre une exposition consacrée à l'éditeur de jeux vidéo Capcom, à découvrir jusqu'au 28 février 2027.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-07.html"
+    },
+    {
+      "emoji": "🌊",
       "categorie": "Science",
-      "titre": "Le mystère de la pierre ponce noire de Fukutoku-Oka-no-Ba",
-      "resume": "Des expériences sur la ponce rejetée par l'éruption sous-marine de 2021 suggèrent que le magma séjournait à faible profondeur, ce qui remet en cause une explication avancée jusqu'ici.",
+      "titre": "Deux couches de carbone stockées au fond des océans",
+      "resume": "Des chercheurs de l'université d'Hokkaido et de la JAMSTEC ont identifié, dans des sédiments, deux réservoirs distincts de carbone profond formés à l'approche du dernier maximum glaciaire.",
       "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-fukutoku-oka-no-ba-black-pumice-volcanic-eruption-discovery-2026.html"
-    },
-    {
-      "emoji": "🏯",
-      "categorie": "Tourisme",
-      "titre": "Un « hôtel éclaté » sur la péninsule de Miura",
-      "resume": "Le Kanagawa relie maisons de port rénovées, un temple bouddhique et des rizières en terrasses pour offrir une expérience d'hôtel répartie dans tout un territoire. Une foire de présentation est prévue le 15 décembre.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/kanagawa-miura-peninsula-distributed-hotel-regional-tourism-2026.html"
-    },
-    {
-      "emoji": "🍵",
-      "categorie": "Économie",
-      "titre": "Un thé au jasmin d'Okinawa pour reconstruire le château de Shuri",
-      "resume": "Le torréfacteur UCC lance une édition limitée de thé au jasmin d'Okinawa : 1,50 yen par bouteille vendue sera reversé à la restauration du château de Shuri.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/kobe-ucc-okinawa-sanpin-tea-shuri-castle-restoration-2026.html"
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-07.html"
     }
   ]
 }
