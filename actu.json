@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-07",
-  "maj": "2026-12-07T06:45:00+01:00",
+  "date": "2026-12-08",
+  "maj": "2026-12-08T06:50:00+01:00",
   "actus": [
     {
-      "emoji": "🥋",
-      "categorie": "Sport",
-      "titre": "Grand Chelem de Tokyo : 12 titres pour les judokas japonais",
-      "resume": "Le Japon a dominé son Grand Chelem à domicile, clos dimanche, avec 12 médailles d'or, dont celles de Yuhei Oino (-81 kg) et du champion du monde Ryuga Tanaka (-73 kg). La Française Madeleine Malonga repart avec l'argent en -78 kg.",
-      "source": "Fédération internationale de judo",
-      "url": "https://ijf.org/news/tokyo-brings-the-grand-slam-season-to-a-close"
-    },
-    {
-      "emoji": "🖌️",
-      "categorie": "Culture",
-      "titre": "L'encrier de Tezuka ferme, à la veille du sacre du shodo",
-      "resume": "Kaimei, pionnier de l'encre liquide pour la calligraphie, utilisée notamment par Osamu Tezuka, cesse son activité après 128 ans. Ses produits survivront chez Astram (Pentel), alors que le shodo vient d'entrer au patrimoine immatériel de l'UNESCO.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151624.php"
-    },
-    {
-      "emoji": "🍚",
-      "categorie": "Insolite",
-      "titre": "La fête Nenneko et sa prêtresse au plateau de riz",
-      "resume": "À Kushimoto (Wakayama), le sanctuaire Konoha a célébré le 6 décembre sa fête séculaire pour la santé des enfants : une miko ouvre la procession, portant sur la tête un récipient rempli de riz, de mochi et de branches de sakaki.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151641.php"
-    },
-    {
-      "emoji": "🗑️",
-      "categorie": "Société",
-      "titre": "Plus de poubelles sur 280 aires d'autoroute",
-      "resume": "Face aux dépôts sauvages, les sociétés d'autoroutes retireront dès janvier 2027 les poubelles d'environ 280 aires sans commerces. Près de 63 % des 20 000 tonnes de déchets collectés chaque année viennent de l'extérieur.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151625.php"
-    },
-    {
-      "emoji": "🎮",
-      "categorie": "Culture",
-      "titre": "Capcom s'expose au musée d'art Sagawa, à Shiga",
-      "resume": "Le musée d'art Sagawa ouvre le 8 décembre une exposition consacrée à l'éditeur de jeux vidéo Capcom, à découvrir jusqu'au 28 février 2027.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-07.html"
-    },
-    {
-      "emoji": "🌊",
+      "emoji": "🧪",
       "categorie": "Science",
-      "titre": "Deux couches de carbone stockées au fond des océans",
-      "resume": "Des chercheurs de l'université d'Hokkaido et de la JAMSTEC ont identifié, dans des sédiments, deux réservoirs distincts de carbone profond formés à l'approche du dernier maximum glaciaire.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-07.html"
+      "titre": "Prix Nobel : Kenso Soai à Stockholm avant la cérémonie",
+      "resume": "Le chimiste Kenso Soai, 76 ans, professeur à l'Université des sciences de Tokyo et colauréat du Nobel de chimie 2026, a évoqué lundi à Stockholm sa quête de l'origine de la chiralité, clé selon lui pour comprendre l'apparition de la vie.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/58532"
+    },
+    {
+      "emoji": "🌧️",
+      "categorie": "Société",
+      "titre": "2026, année la plus pluvieuse de l'histoire à Tokyo",
+      "resume": "Avec 2 230 mm de pluie dans le centre de la capitale, 2026 bat le record de 1938, selon l'Agence météorologique japonaise. La ville a notamment connu 37 jours de pluie d'affilée, du 27 août au 2 octobre.",
+      "source": "Boursorama (AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/tokyo-sous-l-eau-comme-jamais-en-2026-62e4a67bbc2aa6ca4a9861bda601ea86"
+    },
+    {
+      "emoji": "🏃",
+      "categorie": "Sport",
+      "titre": "Le marathon international de Fukuoka annulé par la pluie",
+      "resume": "De fortes pluies, des inondations et des perturbations des transports ont contraint les organisateurs à annuler la course du 6 décembre, étape de la sélection japonaise en vue des Jeux de Los Angeles 2028.",
+      "source": "JAPAN.co.jp",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-08.html"
+    },
+    {
+      "emoji": "🏓",
+      "categorie": "Sport",
+      "titre": "Tennis de table : le Japon en argent à la Coupe du monde mixte",
+      "resume": "En finale de la Coupe du monde par équipes mixtes à Chengdu, le Japon s'est incliné 8-1 face à la Chine, qui décroche un quatrième titre consécutif.",
+      "source": "JAPAN.co.jp",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-08.html"
+    },
+    {
+      "emoji": "🚃",
+      "categorie": "Tourisme",
+      "titre": "Le billet Seishun 18 d'hiver revient le 11 décembre",
+      "resume": "Valable jusqu'au 11 janvier 2027, ce forfait JR pour trains locaux et rapides coûte 10 000 yens pour trois jours et 12 050 yens pour cinq jours. Côté avion, Sapporo accueille ce mois-ci de nouveaux vols directs depuis San Francisco et Vancouver.",
+      "source": "Japan Web Magazine",
+      "url": "https://japanwebmagazine.substack.com/p/japan-travel-news-december-7-2026"
+    },
+    {
+      "emoji": "✨",
+      "categorie": "Culture",
+      "titre": "Osaka : mapping lumineux gratuit à Nakanoshima",
+      "resume": "Du 11 au 25 décembre, la façade de la salle publique centrale de Nakanoshima s'illumine chaque soir de 17 h 30 à 21 h 30 avec le spectacle de projection OSAKA Hikari Renaissance.",
+      "source": "Japan Web Magazine",
+      "url": "https://japanwebmagazine.substack.com/p/japan-travel-news-december-7-2026"
     }
   ]
 }
