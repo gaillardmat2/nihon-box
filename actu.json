@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-09",
-  "maj": "2026-12-09T07:05:00+01:00",
+  "date": "2026-12-10",
+  "maj": "2026-12-10T06:55:00+01:00",
   "actus": [
     {
-      "emoji": "🚌",
+      "emoji": "🎡",
       "categorie": "Tourisme",
-      "titre": "Kyoto adopte des tarifs de bus différents pour les touristes",
-      "resume": "Le conseil municipal a voté mardi un double tarif : le trajet passera de 230 à 200 yens pour les habitants et à 360 yens pour les visiteurs, une première au Japon contre le surtourisme, visée pour l'exercice 2027.",
-      "source": "News Minimalist",
-      "url": "https://www.newsminimalist.com/articles/kyoto-approves-two-tier-bus-fares-for-residents-and-tourists-8c23cf07"
+      "titre": "La grande roue Osaka Wheel rouvre le 15 décembre",
+      "resume": "Fermée depuis plus d'un an après un coup de foudre qui avait bloqué 20 passagers, la plus haute grande roue du Japon (123 m) redémarre pour ses 10 ans, avec un système de secours et un détecteur d'orages.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151682.php"
     },
     {
-      "emoji": "🎬",
+      "emoji": "🚆",
+      "categorie": "Tourisme",
+      "titre": "JR East lance « Luna Azul », un train de nuit Tokyo-Aomori",
+      "resume": "Dès le 16 avril 2027, ce train de nuit reliera Shinagawa à Aomori deux fois par semaine dans chaque sens, uniquement en compartiments privés Green Car, de 31 000 à 37 000 yens par adulte.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151675.php"
+    },
+    {
+      "emoji": "🍺",
       "categorie": "Culture",
-      "titre": "Golden Globes : Virginie Efira nommée pour le film d'Hamaguchi",
-      "resume": "L'actrice belge est en lice pour le prix de la meilleure actrice grâce à « Soudain », le nouveau film de Ryusuke Hamaguchi (Drive My Car), aux côtés de Tao Okamoto. Verdict le 10 janvier.",
-      "source": "The Brussels Times",
-      "url": "https://www.brusselstimes.com/2439828/belgian-actress-virginie-efira-nominated-for-golden-globe-for-role-in-soudain"
+      "titre": "Incendie d'une brasserie chère aux fans de Murakami",
+      "resume": "À Bifuka (Hokkaido), la brasserie Shirakaba, qui vendait une bière baptisée « Wild Sheep Chase » et réunissait les lecteurs de Haruki Murakami, a été presque entièrement détruite par le feu le 9 décembre, sans faire de blessé.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151687.php"
     },
     {
-      "emoji": "🔬",
+      "emoji": "🌡️",
       "categorie": "Science",
-      "titre": "RIKEN cartographie les lipides fixés sur les ribosomes",
-      "resume": "Une nouvelle méthode a repéré plus de 1 200 sites de modification lipidique dans des cellules humaines ; environ 60 % des protéines ribosomiques du cytoplasme en portent au moins un.",
-      "source": "Japan News Briefs (RIKEN)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-09.html"
+      "titre": "Décembre inhabituellement doux : 21,9 °C à Tokyo",
+      "resume": "Le thermomètre a atteint 21,9 °C mardi à Tokyo : la capitale compte désormais trois jours de décembre à 20 °C ou plus, une première en 136 ans de relevés.",
+      "source": "The Canadian Press (Yahoo News)",
+      "url": "https://ca.news.yahoo.com/many-parts-japan-experience-unusually-113552849.html"
     },
     {
-      "emoji": "⚾",
-      "categorie": "Sport",
-      "titre": "Les Yomiuri Giants prolongent leur partenariat avec la JICA",
-      "resume": "L'agence de coopération japonaise et le club de baseball renouvellent leur collaboration, qui compte 19 actions dans 13 pays ; des entraîneurs sont aux Palaos du 9 au 13 décembre.",
-      "source": "Japan News Briefs (JICA)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-09.html"
-    },
-    {
-      "emoji": "💴",
-      "categorie": "Économie",
-      "titre": "La Banque du Japon s'apprête à relever son taux à 1,5 %",
-      "resume": "Selon Kyodo, la BoJ a informé le gouvernement qu'elle porterait son taux directeur de 1,25 % à 1,5 % lors de sa réunion des 17 et 18 décembre, après des signaux fermes du gouverneur Kazuo Ueda.",
-      "source": "The Standard (Kyodo, Reuters)",
-      "url": "https://www.thestandard.com.hk/finance/article/350590/BOJ-has-told-Japan-government-it-plans-to-raise-rate-to-15-percent-next-week-Kyodo-reports"
-    },
-    {
-      "emoji": "🥤",
+      "emoji": "🏃",
       "categorie": "Insolite",
-      "titre": "À Obihiro, des lycéens lancent un smoothie chaud à la betterave",
-      "resume": "Créée par des élèves du lycée Obihiro Otani, cette boisson d'hiver à base de betterave est vendue jusqu'en janvier au café KOTTE, installé dans une pharmacie de la ville, à Hokkaido.",
-      "source": "Japan News Briefs (Kachimai)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-09.html"
+      "titre": "Dotonbori : l'enseigne Glico cachée en attendant la relève",
+      "resume": "Éteinte fin novembre après 12 ans, l'enseigne géante d'Osaka est masquée par un habillage temporaire en attendant la 7e génération au printemps 2027. Le célèbre coureur, lui, est absent : il fait la tournée du Japon.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151683.php"
+    },
+    {
+      "emoji": "🥃",
+      "categorie": "Économie",
+      "titre": "Suntory lance son premier nouveau whisky en huit ans",
+      "resume": "Vendu environ 2 300 yens, il se place entre Kakubin et Ao, alors que la pénurie de whiskies vieillis et la demande étrangère font flamber les prix du whisky japonais.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151665.php"
     }
   ]
 }
