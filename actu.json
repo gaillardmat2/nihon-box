@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-11",
-  "maj": "2026-12-11T06:50:00+01:00",
+  "date": "2026-12-12",
+  "maj": "2026-12-12T06:51:00+01:00",
   "actus": [
     {
-      "emoji": "🪐",
-      "categorie": "Science",
-      "titre": "Mercure : la sonde japonaise Mio se détache de sa jumelle",
-      "resume": "Dans la nuit du 9 au 10 décembre, la sonde Mio de la JAXA s'est séparée de l'orbiteur européen MPO de la mission BepiColombo. Ses premiers signaux ont été captés à Usuda ; la phase scientifique doit démarrer en avril 2027.",
-      "source": "ESA",
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
-    },
-    {
-      "emoji": "🗻",
+      "emoji": "🍫",
       "categorie": "Culture",
-      "titre": "Une exposition immersive sur Hokusai ouvre à New York",
-      "resume": "« The Hokusai: Another Story » fait revivre les Trente-six vues du mont Fuji en sons et en images au Mercer Labs de Manhattan jusqu'au 31 mars. La version tokyoïte de 2025 avait attiré plus de 100 000 visiteurs.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/58709"
-    },
-    {
-      "emoji": "⚾",
-      "categorie": "Sport",
-      "titre": "Draft des joueurs actifs : Seibu recrute Junya Tsuda",
-      "resume": "La 5e édition du « draft des joueurs actifs », qui permet aux pros peu utilisés de changer de club, s'est tenue en ligne le 9 décembre. Les Seibu Lions ont récupéré le lanceur Junya Tsuda des Hanshin Tigers.",
-      "source": "Pacific League",
-      "url": "https://pacificleague.com/en/news/2026/12/10057854"
-    },
-    {
-      "emoji": "🤖",
-      "categorie": "Insolite",
-      "titre": "Des robots IA nettoient les toilettes de la gare d'Akabane",
-      "resume": "JR East et SoftBank ont testé le 10 décembre des robots autonomes qui repèrent la saleté grâce à cinq caméras, actionnent la chasse d'eau et ouvrent les abattants, pour pallier le manque de personnel.",
+      "titre": "La tablette Meiji abandonne l'alu après 100 ans",
+      "resume": "Pour le centenaire de sa tablette de chocolat au lait, lancée en 1926, Meiji remplace l'emballage en aluminium par un papier traité spécial, invoquant le coût et les risques d'approvisionnement. Premières ventes test dès le 23 décembre.",
       "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151690.php"
+      "url": "https://newsonjapan.com/article/151700.php"
     },
     {
-      "emoji": "🦌",
+      "emoji": "🐒",
       "categorie": "Société",
-      "titre": "Le gibier sauvage atteint une consommation record",
-      "resume": "Le Japon a consommé 3 155 tonnes de viande de gibier (sanglier, cerf…) sur l'exercice 2025, un record, avec des ventes en hausse de 19 %. Les autorités s'inquiètent toutefois des circuits de découpe illégaux.",
+      "titre": "Adieu à Punch, le bébé macaque star d'Ichikawa",
+      "resume": "Célèbre pour ne jamais quitter sa peluche d'orang-outan, le jeune macaque Punch est mort le 11 décembre au zoo d'Ichikawa (Chiba), à un an. Il ne mangeait plus depuis le 9 ; la ville annoncera une cérémonie d'adieu.",
       "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151670.php"
+      "url": "https://newsonjapan.com/article/151699.php"
     },
     {
-      "emoji": "🎨",
+      "emoji": "🎡",
+      "categorie": "Tourisme",
+      "titre": "La plus haute grande roue du Japon rouvre à Osaka",
+      "resume": "Fermée depuis plus d'un an après un coup de foudre qui avait bloqué 20 passagers, l'Osaka Wheel (123 m) d'Expocity reprend du service le 15 décembre, avec moteur de secours, surveillance des orages et kits d'urgence dans ses 72 nacelles.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151682.php"
+    },
+    {
+      "emoji": "⚽",
+      "categorie": "Sport",
+      "titre": "Kashima Antlers, club le plus engagé pour le climat",
+      "resume": "La J.League a publié son premier classement des actions climatiques de ses 60 clubs, portant sur le premier semestre 2026. Les Kashima Antlers arrivent en tête avec 26 points.",
+      "source": "J.League",
+      "url": "https://www.jleague.jp/special/sustainability/planet/spl/awards/"
+    },
+    {
+      "emoji": "🎭",
       "categorie": "Culture",
-      "titre": "Akita célèbre le peintre Terasaki Kōgyō, né il y a 160 ans",
-      "resume": "Le musée d'art moderne d'Akita, à Yokote, consacre une rétrospective à ce maître du nihonga du 12 décembre au 14 février, avec des œuvres de Yokoyama Taikan et Hishida Shunsō.",
-      "source": "Japan News Briefs",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-11.html"
+      "titre": "À Nara, des peintures qui font entendre le passé",
+      "resume": "Le musée Yamato Bunkakan expose du 12 décembre au 24 janvier des peintures japonaises montrant instruments de musique, danses rituelles et scènes de kabuki, comme autant de traces des sons et mouvements d'autrefois.",
+      "source": "Museum Yamato Bunkakan",
+      "url": "https://www.kintetsu-g-hd.co.jp/culture/yamato/exhibition/kabuongyoku.html"
+    },
+    {
+      "emoji": "🏛️",
+      "categorie": "Politique",
+      "titre": "Revers pour la baisse de la TVA sur l'alimentation",
+      "resume": "Le 11 décembre, une commission spéciale de la Chambre des conseillers a rejeté, sous l'effet du vote de l'opposition, le projet de ramener à 1 % la taxe sur l'alimentation pendant deux ans, mesure phare de la Première ministre Sanae Takaichi.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151701.php"
     }
   ]
 }
