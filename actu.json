@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-13",
-  "maj": "2026-12-13T06:55:00+01:00",
+  "date": "2026-12-14",
+  "maj": "2026-12-14T06:50:00+01:00",
   "actus": [
     {
-      "emoji": "⛸️",
+      "emoji": "⚾",
       "categorie": "Sport",
-      "titre": "Triplé japonais en finale du Grand Prix de patinage",
-      "resume": "À Chongqing, Mao Shimada, 18 ans, remporte la finale du Grand Prix avec 247,42 points, un record pour une Japonaise dans cette épreuve. Ami Nakai et Mone Chiba complètent un podium 100 % japonais.",
-      "source": "ESPN (AP)",
-      "url": "https://www.espn.com/olympics/figureskating/story/_/id/50760262/shimada-dazzles-win-grand-prix-final-japan-sweeps-podium"
+      "titre": "Un petit lycée d'Hokkaido rêve du Koshien de printemps",
+      "resume": "Le lycée d'Ashoro, qui n'alignait que 15 joueurs cet automne, figure parmi les neuf candidats régionaux de la catégorie « 21e siècle » du Koshien 2027. Verdict le 29 janvier.",
+      "source": "Japan News Briefs (Hokkaido Shimbun)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-14.html"
     },
     {
-      "emoji": "🌊",
+      "emoji": "🏃",
+      "categorie": "Sport",
+      "titre": "Susumu Hara vivra son dernier Hakone Ekiden en janvier",
+      "resume": "L'entraîneur d'Aoyama Gakuin, aux commandes depuis 2004 et neuf fois vainqueur du classement général, quittera son poste après la course de relais des 2 et 3 janvier 2027.",
+      "source": "Japan News Briefs (Nikkan Sports)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-14.html"
+    },
+    {
+      "emoji": "🖌️",
       "categorie": "Culture",
-      "titre": "La Grande Vague d'Hokusai adjugée 2,74 M€ à Paris",
-      "resume": "Une estampe de « La Grande Vague de Kanagawa », gravée dans les années 1830, a été vendue 2,74 millions d'euros vendredi à l'Hôtel Drouot, un record pour une estampe japonaise selon la maison de ventes.",
-      "source": "Kyodo News (via Alo Japan)",
-      "url": "https://www.alojapan.com/1575736/kyodo-news-digest-dec-12/"
+      "titre": "Le Studio Ghibli fait revivre l'art zen du moine Hakuin",
+      "resume": "Du 17 décembre au 11 janvier, le musée KYOCERA de Kyoto présente peintures et calligraphies du moine de l'époque d'Edo, mises en regard d'œuvres animées conçues par Ghibli.",
+      "source": "Japan News Briefs",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-14.html"
     },
     {
-      "emoji": "🌌",
+      "emoji": "🌡️",
       "categorie": "Science",
-      "titre": "Collision de plasma filmée près d'un trou noir géant",
-      "resume": "Une équipe de l'Université d'électro-communications de Tokyo a observé deux nuages de plasma se percuter dans le jet de la radiogalaxie 3C 111, à 10 parsecs du trou noir, grâce à un réseau de radiotélescopes d'Asie de l'Est.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-supermassive-black-hole-plasma-collision-relativistic-jet-3c111-2026.html"
+      "titre": "El Niño record : un hiver doux attendu au Japon",
+      "resume": "L'Agence météo relève une anomalie de +4,6 °C dans le Pacifique équatorial, un record pour le 3e mois d'affilée. Tokyo a dépassé 20 °C trois jours en décembre, une première en 136 ans.",
+      "source": "News On Japan (TBS)",
+      "url": "https://newsonjapan.com/article/151715.php"
     },
     {
-      "emoji": "📚",
-      "categorie": "Société",
-      "titre": "Kodansha n'a jamais envoyé les lots de 5 500 gagnants",
-      "resume": "L'éditeur du Weekly Shōnen Magazine reconnaît que plus de 5 500 gagnants de près de 170 concours n'ont pas reçu leur prix. Il prévoit des compensations totalisant plusieurs centaines de millions de yens.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151706.php"
-    },
-    {
-      "emoji": "🪥",
+      "emoji": "🐕",
       "categorie": "Insolite",
-      "titre": "Des brosses à dents mystères livrées dans tout le Japon",
-      "resume": "Des particuliers reçoivent des brosses à dents qu'ils n'ont jamais commandées. Une technique d'arnaque dite « brushing » : des vendeurs utilisent ces envois fictifs pour gonfler les avis de leurs produits en ligne.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151703.php"
+      "titre": "22 chiens de particuliers recrutés par la police d'Okinawa",
+      "resume": "Dressés par leurs propriétaires, ces chiens aideront en 2027 aux enquêtes et à la recherche de personnes disparues. Leurs maîtres ont reçu leur lettre de nomination le 11 décembre.",
+      "source": "News On Japan (Okinawa TV)",
+      "url": "https://newsonjapan.com/article/151720.php"
     },
     {
-      "emoji": "📉",
+      "emoji": "💴",
       "categorie": "Économie",
-      "titre": "Le Nikkei chute de 3,76 % sur fond de doutes sur l'IA",
-      "resume": "La Bourse de Tokyo a perdu 2 249 points vendredi, clôturant à 57 564, les investisseurs s'inquiétant du financement des infrastructures d'IA. La Banque du Japon se réunit le 17 décembre.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151698.php"
+      "titre": "Fuite de données : Rakuten Securities versera 2 000 yens",
+      "resume": "Après la fuite révélée le 17 novembre, qui touche environ 2,71 millions d'enregistrements, le courtier indemnisera chaque client concerné ; les pertes réelles seront examinées à part.",
+      "source": "Japan News Briefs (Rakuten Securities)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-14.html"
     }
   ]
 }
