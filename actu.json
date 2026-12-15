@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-14",
-  "maj": "2026-12-14T06:50:00+01:00",
+  "date": "2026-12-15",
+  "maj": "2026-12-15T06:45:00+01:00",
   "actus": [
     {
-      "emoji": "⚾",
-      "categorie": "Sport",
-      "titre": "Un petit lycée d'Hokkaido rêve du Koshien de printemps",
-      "resume": "Le lycée d'Ashoro, qui n'alignait que 15 joueurs cet automne, figure parmi les neuf candidats régionaux de la catégorie « 21e siècle » du Koshien 2027. Verdict le 29 janvier.",
-      "source": "Japan News Briefs (Hokkaido Shimbun)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-14.html"
-    },
-    {
-      "emoji": "🏃",
-      "categorie": "Sport",
-      "titre": "Susumu Hara vivra son dernier Hakone Ekiden en janvier",
-      "resume": "L'entraîneur d'Aoyama Gakuin, aux commandes depuis 2004 et neuf fois vainqueur du classement général, quittera son poste après la course de relais des 2 et 3 janvier 2027.",
-      "source": "Japan News Briefs (Nikkan Sports)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-14.html"
-    },
-    {
-      "emoji": "🖌️",
+      "emoji": "🌀",
       "categorie": "Culture",
-      "titre": "Le Studio Ghibli fait revivre l'art zen du moine Hakuin",
-      "resume": "Du 17 décembre au 11 janvier, le musée KYOCERA de Kyoto présente peintures et calligraphies du moine de l'époque d'Edo, mises en regard d'œuvres animées conçues par Ghibli.",
-      "source": "Japan News Briefs",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-14.html"
+      "titre": "« Arashi », la tempête, élu kanji de l'année 2026",
+      "resume": "Le caractère 嵐 (arashi) a été désigné kanji de 2026. Il évoque à la fois la fin des activités du groupe Arashi et la série de typhons qui a marqué l'année.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151730.php"
     },
     {
-      "emoji": "🌡️",
+      "emoji": "🎿",
+      "categorie": "Sport",
+      "titre": "Saut à ski : Ryoyu Kobayashi signe sa 1re victoire de la saison",
+      "resume": "À Titisee-Neustadt (Allemagne), Ryoyu Kobayashi s'est imposé avec 294 points, son 38e succès en Coupe du monde selon Kyodo. Ren Nikaido a pris la 4e place.",
+      "source": "Japan News Briefs (Kobe Shimbun)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-15.html"
+    },
+    {
+      "emoji": "🌱",
       "categorie": "Science",
-      "titre": "El Niño record : un hiver doux attendu au Japon",
-      "resume": "L'Agence météo relève une anomalie de +4,6 °C dans le Pacifique équatorial, un record pour le 3e mois d'affilée. Tokyo a dépassé 20 °C trois jours en décembre, une première en 136 ans.",
-      "source": "News On Japan (TBS)",
-      "url": "https://newsonjapan.com/article/151715.php"
+      "titre": "Comment les plantes « sentent » le CO2 : une découverte japonaise",
+      "resume": "Une étude menée par des chercheurs japonais, publiée dans Science, identifie deux protéines qui détectent un signal lié au CO2 et relient la chimie des feuilles à leurs échanges d'eau et de carbone.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-plant-carbon-dioxide-sensing-stomata-molecular-discovery-nagoya-riken-2026.html"
     },
     {
-      "emoji": "🐕",
-      "categorie": "Insolite",
-      "titre": "22 chiens de particuliers recrutés par la police d'Okinawa",
-      "resume": "Dressés par leurs propriétaires, ces chiens aideront en 2027 aux enquêtes et à la recherche de personnes disparues. Leurs maîtres ont reçu leur lettre de nomination le 11 décembre.",
-      "source": "News On Japan (Okinawa TV)",
-      "url": "https://newsonjapan.com/article/151720.php"
+      "emoji": "♨️",
+      "categorie": "Tourisme",
+      "titre": "Hakone : ouverture d'un hôtel où chaque chambre a son onsen",
+      "resume": "L'Hotel The Mitsui Hakone ouvre ce 15 décembre à Kowakudani. Ses 126 chambres disposent toutes d'un bain privé alimenté par une source chaude.",
+      "source": "Japan Web Magazine",
+      "url": "https://japanwebmagazine.substack.com/p/japan-travel-news-december-14-2026"
     },
     {
-      "emoji": "💴",
+      "emoji": "🍙",
       "categorie": "Économie",
-      "titre": "Fuite de données : Rakuten Securities versera 2 000 yens",
-      "resume": "Après la fuite révélée le 17 novembre, qui touche environ 2,71 millions d'enregistrements, le courtier indemnisera chaque client concerné ; les pertes réelles seront examinées à part.",
-      "source": "Japan News Briefs (Rakuten Securities)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-14.html"
+      "titre": "La TVA sur l'alimentation ramenée à 1 % pendant deux ans",
+      "resume": "Le Parlement a adopté le 14 décembre une loi abaissant la taxe à la consommation sur les produits alimentaires à 1 % à partir d'avril 2027. Une première baisse de cette taxe depuis 1989.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151728.php"
+    },
+    {
+      "emoji": "🧵",
+      "categorie": "Insolite",
+      "titre": "800 mètres de tenugui exposés à Takanawa",
+      "resume": "À MoN Takanawa (Tokyo), 91 longs tenugui, ces serviettes de coton traditionnelles, forment une installation gratuite d'environ 800 mètres pour l'hiver.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-tenugui-textile-art-800-meters-eirakuya-mon-takanawa-installation-2026.html"
     }
   ]
 }
