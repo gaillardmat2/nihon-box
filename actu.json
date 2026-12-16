@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-15",
-  "maj": "2026-12-15T06:45:00+01:00",
+  "date": "2026-12-16",
+  "maj": "2026-12-16T06:51:00+01:00",
   "actus": [
     {
-      "emoji": "🌀",
-      "categorie": "Culture",
-      "titre": "« Arashi », la tempête, élu kanji de l'année 2026",
-      "resume": "Le caractère 嵐 (arashi) a été désigné kanji de 2026. Il évoque à la fois la fin des activités du groupe Arashi et la série de typhons qui a marqué l'année.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151730.php"
-    },
-    {
-      "emoji": "🎿",
-      "categorie": "Sport",
-      "titre": "Saut à ski : Ryoyu Kobayashi signe sa 1re victoire de la saison",
-      "resume": "À Titisee-Neustadt (Allemagne), Ryoyu Kobayashi s'est imposé avec 294 points, son 38e succès en Coupe du monde selon Kyodo. Ren Nikaido a pris la 4e place.",
-      "source": "Japan News Briefs (Kobe Shimbun)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-15.html"
-    },
-    {
-      "emoji": "🌱",
+      "emoji": "🐟",
       "categorie": "Science",
-      "titre": "Comment les plantes « sentent » le CO2 : une découverte japonaise",
-      "resume": "Une étude menée par des chercheurs japonais, publiée dans Science, identifie deux protéines qui détectent un signal lié au CO2 et relient la chimie des feuilles à leurs échanges d'eau et de carbone.",
+      "titre": "Des lunettes à prismes pour comprendre la vision des poissons",
+      "resume": "À l'Université de Kyoto, un étudiant de licence et son encadrant ont équipé des cichlidés de mini-lunettes à prismes : les poissons ratent bien plus souvent leur proie, signe qu'ils utilisent leurs deux yeux pour juger les distances.",
       "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-plant-carbon-dioxide-sensing-stomata-molecular-discovery-nagoya-riken-2026.html"
+      "url": "https://japan.co.jp/e/reports/kyoto-university-fish-prism-goggles-binocular-depth-perception-research-2026.html"
     },
     {
-      "emoji": "♨️",
+      "emoji": "🤾",
+      "categorie": "Sport",
+      "titre": "Handball : Brave Kings Kariya champion du Japon",
+      "resume": "Le 13 décembre à Tokyo, Kariya a dominé Zeekstar Tokyo 37 à 29 en finale du championnat du Japon masculin. C'est son troisième titre dans cette compétition, le premier depuis 2015.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-brave-kings-kariya-mens-handball-national-championship-2026.html"
+    },
+    {
+      "emoji": "🚲",
       "categorie": "Tourisme",
-      "titre": "Hakone : ouverture d'un hôtel où chaque chambre a son onsen",
-      "resume": "L'Hotel The Mitsui Hakone ouvre ce 15 décembre à Kowakudani. Ses 126 chambres disposent toutes d'un bain privé alimenté par une source chaude.",
-      "source": "Japan Web Magazine",
-      "url": "https://japanwebmagazine.substack.com/p/japan-travel-news-december-14-2026"
-    },
-    {
-      "emoji": "🍙",
-      "categorie": "Économie",
-      "titre": "La TVA sur l'alimentation ramenée à 1 % pendant deux ans",
-      "resume": "Le Parlement a adopté le 14 décembre une loi abaissant la taxe à la consommation sur les produits alimentaires à 1 % à partir d'avril 2027. Une première baisse de cette taxe depuis 1989.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151728.php"
-    },
-    {
-      "emoji": "🧵",
-      "categorie": "Insolite",
-      "titre": "800 mètres de tenugui exposés à Takanawa",
-      "resume": "À MoN Takanawa (Tokyo), 91 longs tenugui, ces serviettes de coton traditionnelles, forment une installation gratuite d'environ 800 mètres pour l'hiver.",
+      "titre": "Kagawa : 150 vélos électriques en libre-service",
+      "resume": "Un réseau de 150 vélos à assistance électrique et 30 stations relie désormais Marugame, Sakaide et Utazu, au bord de la mer intérieure de Seto. Comptez 200 yens le quart d'heure.",
       "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-tenugui-textile-art-800-meters-eirakuya-mon-takanawa-installation-2026.html"
+      "url": "https://japan.co.jp/e/reports/kagawa-marugame-regional-electric-bicycle-sharing-tourism-network-2026.html"
+    },
+    {
+      "emoji": "🚗",
+      "categorie": "Économie",
+      "titre": "Nissan va investir 1,4 milliard de dollars aux États-Unis",
+      "resume": "Le constructeur prévoit de moderniser trois usines du Tennessee et du Mississippi, avec environ 1 500 emplois d'ici 2030, une Rogue hybride e-POWER en 2028 et le retour du Xterra.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-nissan-1-4-billion-us-manufacturing-hybrid-investment-2026.html"
+    },
+    {
+      "emoji": "🎨",
+      "categorie": "Culture",
+      "titre": "Hiroshima expose la collection du « roi des cabarets »",
+      "resume": "Le musée d'art de la préfecture d'Hiroshima présente jusqu'au 7 février environ 80 œuvres réunies par Taro Fukutomi, patron de 44 cabarets et grand amateur de peinture japonaise moderne.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-fukutomi-taro-showa-cabaret-king-art-collection-hiroshima-2026.html"
+    },
+    {
+      "emoji": "🖼️",
+      "categorie": "Culture",
+      "titre": "Grand ménage d'hiver au musée Ohara de Kurashiki",
+      "resume": "Une soixantaine d'employés ont nettoyé cadres et vitres de 150 à 200 œuvres, dont les Nymphéas de Monet, dans ce musée qui fêtera son centenaire en 2030.",
+      "source": "Japan News Briefs",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-16.html"
     }
   ]
 }
