@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-16",
-  "maj": "2026-12-16T06:51:00+01:00",
+  "date": "2026-12-17",
+  "maj": "2026-12-17T06:51:00+01:00",
   "actus": [
     {
-      "emoji": "🐟",
-      "categorie": "Science",
-      "titre": "Des lunettes à prismes pour comprendre la vision des poissons",
-      "resume": "À l'Université de Kyoto, un étudiant de licence et son encadrant ont équipé des cichlidés de mini-lunettes à prismes : les poissons ratent bien plus souvent leur proie, signe qu'ils utilisent leurs deux yeux pour juger les distances.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/kyoto-university-fish-prism-goggles-binocular-depth-perception-research-2026.html"
-    },
-    {
-      "emoji": "🤾",
-      "categorie": "Sport",
-      "titre": "Handball : Brave Kings Kariya champion du Japon",
-      "resume": "Le 13 décembre à Tokyo, Kariya a dominé Zeekstar Tokyo 37 à 29 en finale du championnat du Japon masculin. C'est son troisième titre dans cette compétition, le premier depuis 2015.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-brave-kings-kariya-mens-handball-national-championship-2026.html"
-    },
-    {
-      "emoji": "🚲",
+      "emoji": "✈️",
       "categorie": "Tourisme",
-      "titre": "Kagawa : 150 vélos électriques en libre-service",
-      "resume": "Un réseau de 150 vélos à assistance électrique et 30 stations relie désormais Marugame, Sakaide et Utazu, au bord de la mer intérieure de Seto. Comptez 200 yens le quart d'heure.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/kagawa-marugame-regional-electric-bicycle-sharing-tourism-network-2026.html"
+      "titre": "Novembre record : 3,62 millions de visiteurs au Japon",
+      "resume": "Selon l'office du tourisme JNTO, le Japon a accueilli environ 3,62 millions de visiteurs étrangers en novembre (+3 %), un record pour ce mois. La Corée du Sud dépasse pour la première fois les 10 millions de voyageurs sur une année.",
+      "source": "Travel Voice",
+      "url": "https://www.travelvoice.jp/english/20261216-161043"
     },
     {
-      "emoji": "🚗",
-      "categorie": "Économie",
-      "titre": "Nissan va investir 1,4 milliard de dollars aux États-Unis",
-      "resume": "Le constructeur prévoit de moderniser trois usines du Tennessee et du Mississippi, avec environ 1 500 emplois d'ici 2030, une Rogue hybride e-POWER en 2028 et le retour du Xterra.",
+      "emoji": "🏎️",
+      "categorie": "Sport",
+      "titre": "Takuma Sato de retour aux 500 miles d'Indianapolis",
+      "resume": "Double vainqueur de l'épreuve, Takuma Sato pilotera la Honda n°23 de l'écurie Dreyer & Reinbold pour la 111e édition des 500 miles d'Indianapolis, prévue le 30 mai 2027. Il devra encore passer les qualifications.",
       "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-nissan-1-4-billion-us-manufacturing-hybrid-investment-2026.html"
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
     },
     {
-      "emoji": "🎨",
+      "emoji": "🌊",
       "categorie": "Culture",
-      "titre": "Hiroshima expose la collection du « roi des cabarets »",
-      "resume": "Le musée d'art de la préfecture d'Hiroshima présente jusqu'au 7 février environ 80 œuvres réunies par Taro Fukutomi, patron de 44 cabarets et grand amateur de peinture japonaise moderne.",
+      "titre": "Les peintures de Hokusai reviennent à Tokyo… en numérique",
+      "resume": "Jusqu'au 28 mars 2027, le centre NTT InterCommunication de Tokyo présente des reproductions en très haute définition de peintures de Hokusai, paravents compris, conservées au musée national d'art asiatique du Smithsonian.",
       "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-fukutomi-taro-showa-cabaret-king-art-collection-hiroshima-2026.html"
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
     },
     {
-      "emoji": "🖼️",
-      "categorie": "Culture",
-      "titre": "Grand ménage d'hiver au musée Ohara de Kurashiki",
-      "resume": "Une soixantaine d'employés ont nettoyé cadres et vitres de 150 à 200 œuvres, dont les Nymphéas de Monet, dans ce musée qui fêtera son centenaire en 2030.",
-      "source": "Japan News Briefs",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-16.html"
+      "emoji": "🐗",
+      "categorie": "Insolite",
+      "titre": "Le sanglier se mange de préférence en curry",
+      "resume": "Une enquête de l'Université du Tohoku auprès de 537 consommateurs a comparé dix plats à base de sanglier : le curry arrive en tête, devant la viande grillée et la fondue en marmite.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
+    },
+    {
+      "emoji": "⚗️",
+      "categorie": "Science",
+      "titre": "Un catalyseur au cuivre transforme les nitrates en ammoniac",
+      "resume": "Des chimistes de l'Université du Tohoku et de l'université indienne SRM ont mis au point un matériau poreux contenant du cuivre qui convertit par électrochimie les nitrates en ammoniac, avec une sélectivité allant jusqu'à 92 % en laboratoire.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
+    },
+    {
+      "emoji": "🏮",
+      "categorie": "Société",
+      "titre": "Setagaya : le marché Boro-ichi, une tradition depuis 1578",
+      "resume": "Le célèbre marché aux puces de Setagaya, né en 1578, s'est tenu les 15 et 16 décembre près de l'ancienne résidence du magistrat et reviendra les 15 et 16 janvier : antiquités, vêtements et objets du quotidien.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
     }
   ]
 }
