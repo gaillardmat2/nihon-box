@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-17",
-  "maj": "2026-12-17T06:51:00+01:00",
+  "date": "2026-12-18",
+  "maj": "2026-12-18T06:55:00+01:00",
   "actus": [
+    {
+      "emoji": "⚫",
+      "categorie": "Sport",
+      "titre": "Go : à 13 ans, Reo Fujita bat un record vieux de 45 ans",
+      "resume": "Le jeune professionnel Reo Fujita, 13 ans, est devenu le plus jeune joueur qualifié pour le tableau principal du Tengen, l'un des sept grands titres du go japonais, grâce à sa victoire du 16 décembre à Osaka.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151760.php"
+    },
+    {
+      "emoji": "🚂",
+      "categorie": "Tourisme",
+      "titre": "Le musée ferroviaire de Kyoto propose un voyage dans le temps en VR",
+      "resume": "Pour ses 10 ans, le Kyoto Railway Museum (JR West) ouvre ce 18 décembre un « train de l'espace-temps » : 12 minutes en réalité virtuelle avec vibrations, du Kyoto d'aujourd'hui vers le passé puis le futur. Entrée adulte : 1 500 yens.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151761.php"
+    },
     {
       "emoji": "✈️",
       "categorie": "Tourisme",
-      "titre": "Novembre record : 3,62 millions de visiteurs au Japon",
-      "resume": "Selon l'office du tourisme JNTO, le Japon a accueilli environ 3,62 millions de visiteurs étrangers en novembre (+3 %), un record pour ce mois. La Corée du Sud dépasse pour la première fois les 10 millions de voyageurs sur une année.",
-      "source": "Travel Voice",
-      "url": "https://www.travelvoice.jp/english/20261216-161043"
+      "titre": "Narita supprime ses vieux postes de contrôle de la gare T2",
+      "resume": "L'aéroport de Narita a retiré les comptoirs d'inspection installés en 1992 à la gare de son terminal 2, inutiles depuis 2015. L'espace libéré deviendra une salle d'attente pour fluidifier l'affluence des voyageurs.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151758.php"
     },
     {
-      "emoji": "🏎️",
-      "categorie": "Sport",
-      "titre": "Takuma Sato de retour aux 500 miles d'Indianapolis",
-      "resume": "Double vainqueur de l'épreuve, Takuma Sato pilotera la Honda n°23 de l'écurie Dreyer & Reinbold pour la 111e édition des 500 miles d'Indianapolis, prévue le 30 mai 2027. Il devra encore passer les qualifications.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
-    },
-    {
-      "emoji": "🌊",
-      "categorie": "Culture",
-      "titre": "Les peintures de Hokusai reviennent à Tokyo… en numérique",
-      "resume": "Jusqu'au 28 mars 2027, le centre NTT InterCommunication de Tokyo présente des reproductions en très haute définition de peintures de Hokusai, paravents compris, conservées au musée national d'art asiatique du Smithsonian.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
-    },
-    {
-      "emoji": "🐗",
+      "emoji": "🏯",
       "categorie": "Insolite",
-      "titre": "Le sanglier se mange de préférence en curry",
-      "resume": "Une enquête de l'Université du Tohoku auprès de 537 consommateurs a comparé dix plats à base de sanglier : le curry arrive en tête, devant la viande grillée et la fondue en marmite.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
+      "titre": "Himeji : le château en sable abîmé trois jours après son installation",
+      "resume": "Une sculpture du château de Himeji faite de 8 tonnes de sable a été retrouvée en partie effondrée le 15 décembre. Les organisateurs, qui ont relevé des traces de pas dans la zone protégée, soupçonnent un acte de vandalisme.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151759.php"
     },
     {
-      "emoji": "⚗️",
-      "categorie": "Science",
-      "titre": "Un catalyseur au cuivre transforme les nitrates en ammoniac",
-      "resume": "Des chimistes de l'Université du Tohoku et de l'université indienne SRM ont mis au point un matériau poreux contenant du cuivre qui convertit par électrochimie les nitrates en ammoniac, avec une sélectivité allant jusqu'à 92 % en laboratoire.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
-    },
-    {
-      "emoji": "🏮",
+      "emoji": "🐻",
       "categorie": "Société",
-      "titre": "Setagaya : le marché Boro-ichi, une tradition depuis 1578",
-      "resume": "Le célèbre marché aux puces de Setagaya, né en 1578, s'est tenu les 15 et 16 décembre près de l'ancienne résidence du magistrat et reviendra les 15 et 16 janvier : antiquités, vêtements et objets du quotidien.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-17.html"
+      "titre": "Ours : le gouvernement veut exonérer certains chasseurs de taxe",
+      "resume": "Face à la multiplication des attaques d'ours, Tokyo envisage de supprimer la taxe de chasse (5 500 à 16 500 yens) pour les chasseurs mobilisés lors des tirs d'urgence et des abattages autorisés par les collectivités.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151752.php"
+    },
+    {
+      "emoji": "💴",
+      "categorie": "Économie",
+      "titre": "Recettes fiscales : le cap des 90 000 milliards de yens franchi",
+      "resume": "Portées par les hausses de salaires, les bénéfices des entreprises et l'inflation, les recettes fiscales de l'État japonais devraient dépasser pour la première fois 90 000 milliards de yens sur l'exercice 2026, un septième record d'affilée.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59141"
     }
   ]
 }
