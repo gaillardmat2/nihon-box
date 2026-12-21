@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-18",
-  "maj": "2026-12-18T06:55:00+01:00",
+  "date": "2026-12-21",
+  "maj": "2026-12-21T06:52:00+01:00",
   "actus": [
     {
-      "emoji": "⚫",
+      "emoji": "🏆",
       "categorie": "Sport",
-      "titre": "Go : à 13 ans, Reo Fujita bat un record vieux de 45 ans",
-      "resume": "Le jeune professionnel Reo Fujita, 13 ans, est devenu le plus jeune joueur qualifié pour le tableau principal du Tengen, l'un des sept grands titres du go japonais, grâce à sa victoire du 16 décembre à Osaka.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151760.php"
+      "titre": "Sumo : Asanoyama redevient sekiwake au nouveau banzuke",
+      "resume": "Le classement du tournoi de janvier est paru ce 21 décembre : Asanoyama retrouve le rang de sekiwake, Wakamotoharu celui de komusubi, et Asahifuji débute en makuuchi. Rendez-vous du 10 au 24 janvier au Ryogoku Kokugikan.",
+      "source": "Dohyo no Mokugekisha",
+      "url": "https://dohyounomokugekisya.net/archives/61338.html"
     },
     {
-      "emoji": "🚂",
+      "emoji": "🌸",
       "categorie": "Tourisme",
-      "titre": "Le musée ferroviaire de Kyoto propose un voyage dans le temps en VR",
-      "resume": "Pour ses 10 ans, le Kyoto Railway Museum (JR West) ouvre ce 18 décembre un « train de l'espace-temps » : 12 minutes en réalité virtuelle avec vibrations, du Kyoto d'aujourd'hui vers le passé puis le futur. Entrée adulte : 1 500 yens.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151761.php"
+      "titre": "Sakura 2027 : premières fleurs attendues à Tokyo le 19 mars",
+      "resume": "Selon la première prévision de la Japan Meteorological Corporation, les cerisiers fleuriront plus tôt que d'habitude : Tokyo ouvrirait le bal le 19 mars, suivie de Nagoya le 20, puis de Hiroshima et Kochi le 21.",
+      "source": "Nippon.com",
+      "url": "https://www.nippon.com/en/articles/-/59113"
     },
     {
-      "emoji": "✈️",
-      "categorie": "Tourisme",
-      "titre": "Narita supprime ses vieux postes de contrôle de la gare T2",
-      "resume": "L'aéroport de Narita a retiré les comptoirs d'inspection installés en 1992 à la gare de son terminal 2, inutiles depuis 2015. L'espace libéré deviendra une salle d'attente pour fluidifier l'affluence des voyageurs.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151758.php"
-    },
-    {
-      "emoji": "🏯",
-      "categorie": "Insolite",
-      "titre": "Himeji : le château en sable abîmé trois jours après son installation",
-      "resume": "Une sculpture du château de Himeji faite de 8 tonnes de sable a été retrouvée en partie effondrée le 15 décembre. Les organisateurs, qui ont relevé des traces de pas dans la zone protégée, soupçonnent un acte de vandalisme.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151759.php"
-    },
-    {
-      "emoji": "🐻",
+      "emoji": "❄️",
       "categorie": "Société",
-      "titre": "Ours : le gouvernement veut exonérer certains chasseurs de taxe",
-      "resume": "Face à la multiplication des attaques d'ours, Tokyo envisage de supprimer la taxe de chasse (5 500 à 16 500 yens) pour les chasseurs mobilisés lors des tirs d'urgence et des abattages autorisés par les collectivités.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151752.php"
+      "titre": "Tokyo voit tomber sa première neige de la saison",
+      "resume": "La neige est apparue dans le centre de Tokyo le 20 décembre, 14 jours plus tôt que la moyenne. Des tronçons d'autoroutes ont été fermés par précaution, et plus de 10 cm sont tombés en trois heures à Nikko et Kusatsu.",
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/039christmas-is-coming039-as-tokyo-sees-the-seasons-first-snowfall"
     },
     {
-      "emoji": "💴",
-      "categorie": "Économie",
-      "titre": "Recettes fiscales : le cap des 90 000 milliards de yens franchi",
-      "resume": "Portées par les hausses de salaires, les bénéfices des entreprises et l'inflation, les recettes fiscales de l'État japonais devraient dépasser pour la première fois 90 000 milliards de yens sur l'exercice 2026, un septième record d'affilée.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59141"
+      "emoji": "🌊",
+      "categorie": "Science",
+      "titre": "Séisme à Hokkaido : une semaine de vigilance dans le nord-est",
+      "resume": "Après une secousse le 18 décembre au soir, l'agence météo japonaise appelle 182 communes, de Hokkaido à Chiba, à la vigilance pendant une semaine. Un séisme plus puissant est jugé possible, mais n'a rien de certain.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151800.php"
+    },
+    {
+      "emoji": "🍔",
+      "categorie": "Insolite",
+      "titre": "Kyoto : un McDonald's ouvre face au château de Nijo",
+      "resume": "Un McDonald's à la façade d'inspiration traditionnelle ouvre ce 21 décembre à 7 h, juste en face du château de Nijo, à Kyoto.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151803.php"
+    },
+    {
+      "emoji": "🎍",
+      "categorie": "Société",
+      "titre": "Cartes de vœux : 16e année de baisse d'affilée",
+      "resume": "La poste japonaise accepte depuis le 20 décembre les nengajo, ces cartes de vœux du Nouvel An. Environ 560 millions ont été émises pour 2027, soit près de 25 % de moins qu'un an plus tôt.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151795.php"
     }
   ]
 }
