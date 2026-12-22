@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-21",
-  "maj": "2026-12-21T06:52:00+01:00",
+  "date": "2026-12-22",
+  "maj": "2026-12-22T06:58:00+01:00",
   "actus": [
     {
-      "emoji": "🏆",
+      "emoji": "🥊",
       "categorie": "Sport",
-      "titre": "Sumo : Asanoyama redevient sekiwake au nouveau banzuke",
-      "resume": "Le classement du tournoi de janvier est paru ce 21 décembre : Asanoyama retrouve le rang de sekiwake, Wakamotoharu celui de komusubi, et Asahifuji débute en makuuchi. Rendez-vous du 10 au 24 janvier au Ryogoku Kokugikan.",
-      "source": "Dohyo no Mokugekisha",
-      "url": "https://dohyounomokugekisya.net/archives/61338.html"
+      "titre": "Boxe : Naoya Inoue monte chez les poids plume",
+      "resume": "Invaincu en 33 combats, le « Monstre » abandonne ses ceintures des super-coqs pour défier l'Américain Bruce Carrington, champion WBC, le 9 mars 2027 au Tokyo Dome. Objectif : un titre mondial dans une 5e catégorie.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59311"
     },
     {
-      "emoji": "🌸",
-      "categorie": "Tourisme",
-      "titre": "Sakura 2027 : premières fleurs attendues à Tokyo le 19 mars",
-      "resume": "Selon la première prévision de la Japan Meteorological Corporation, les cerisiers fleuriront plus tôt que d'habitude : Tokyo ouvrirait le bal le 19 mars, suivie de Nagoya le 20, puis de Hiroshima et Kochi le 21.",
-      "source": "Nippon.com",
-      "url": "https://www.nippon.com/en/articles/-/59113"
+      "emoji": "🎿",
+      "categorie": "Sport",
+      "titre": "Saut à ski : Nozomi Maruyama s'impose à Engelberg",
+      "resume": "Avec des sauts de 132 et 133 m, la Japonaise a décroché en Suisse sa 7e victoire en Coupe du monde, la première de la saison. Chez les hommes, Ren Nikaido a pris la 2e place.",
+      "source": "Japan News Briefs (Nikkan Sports)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-22.html"
     },
     {
-      "emoji": "❄️",
+      "emoji": "👑",
       "categorie": "Société",
-      "titre": "Tokyo voit tomber sa première neige de la saison",
-      "resume": "La neige est apparue dans le centre de Tokyo le 20 décembre, 14 jours plus tôt que la moyenne. Des tronçons d'autoroutes ont été fermés par précaution, et plus de 10 cm sont tombés en trois heures à Nikko et Kusatsu.",
-      "source": "The Star",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/039christmas-is-coming039-as-tokyo-sees-the-seasons-first-snowfall"
+      "titre": "Famille impériale : première hausse des dotations en 30 ans",
+      "resume": "Le conseil présidé par la Première ministre Takaichi a approuvé une hausse de 3,4 % des fonds privés de l'Empereur et de ses proches, portés à 335 millions de yens par an. La loi sera révisée à la prochaine session de la Diète.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59319"
     },
     {
-      "emoji": "🌊",
+      "emoji": "💴",
+      "categorie": "Économie",
+      "titre": "Shunto 2027 : Takaichi réclame des hausses de salaires",
+      "resume": "Face au syndicat Rengo et au patronat, la Première ministre a demandé des augmentations de salaire de base supérieures à l'inflation, en insistant sur la marge de manœuvre des PME.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59327"
+    },
+    {
+      "emoji": "🦀",
       "categorie": "Science",
-      "titre": "Séisme à Hokkaido : une semaine de vigilance dans le nord-est",
-      "resume": "Après une secousse le 18 décembre au soir, l'agence météo japonaise appelle 182 communes, de Hokkaido à Chiba, à la vigilance pendant une semaine. Un séisme plus puissant est jugé possible, mais n'a rien de certain.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151800.php"
+      "titre": "Kanazawa : des écoliers construisent des robots-crabes",
+      "resume": "Vingt-quatre élèves d'Ishikawa ont conçu des robots inspirés du crabe des neiges local et passé des épreuves de qualification. Les meilleures équipes iront à un concours national à Fukui en mars.",
+      "source": "Japan News Briefs (Ishikawa TV / FNN)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-22.html"
     },
     {
-      "emoji": "🍔",
-      "categorie": "Insolite",
-      "titre": "Kyoto : un McDonald's ouvre face au château de Nijo",
-      "resume": "Un McDonald's à la façade d'inspiration traditionnelle ouvre ce 21 décembre à 7 h, juste en face du château de Nijo, à Kyoto.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151803.php"
-    },
-    {
-      "emoji": "🎍",
-      "categorie": "Société",
-      "titre": "Cartes de vœux : 16e année de baisse d'affilée",
-      "resume": "La poste japonaise accepte depuis le 20 décembre les nengajo, ces cartes de vœux du Nouvel An. Environ 560 millions ont été émises pour 2027, soit près de 25 % de moins qu'un an plus tôt.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151795.php"
+      "emoji": "🐑",
+      "categorie": "Culture",
+      "titre": "Okayama : un mouton géant en jonc pour l'année 2027",
+      "resume": "À Hayashima, un sanctuaire prépare l'année du Mouton avec une plaque votive de 2,7 m dont la toison est faite de jonc, une plante autrefois cultivée sur place. Elle sera illuminée le 31 décembre et du 1er au 3 janvier.",
+      "source": "Japan News Briefs (OHK / FNN)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-22.html"
     }
   ]
 }
