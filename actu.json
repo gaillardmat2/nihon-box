@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-22",
-  "maj": "2026-12-22T06:58:00+01:00",
+  "date": "2026-12-23",
+  "maj": "2026-12-23T07:05:00+01:00",
   "actus": [
     {
-      "emoji": "🥊",
-      "categorie": "Sport",
-      "titre": "Boxe : Naoya Inoue monte chez les poids plume",
-      "resume": "Invaincu en 33 combats, le « Monstre » abandonne ses ceintures des super-coqs pour défier l'Américain Bruce Carrington, champion WBC, le 9 mars 2027 au Tokyo Dome. Objectif : un titre mondial dans une 5e catégorie.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59311"
-    },
-    {
-      "emoji": "🎿",
-      "categorie": "Sport",
-      "titre": "Saut à ski : Nozomi Maruyama s'impose à Engelberg",
-      "resume": "Avec des sauts de 132 et 133 m, la Japonaise a décroché en Suisse sa 7e victoire en Coupe du monde, la première de la saison. Chez les hommes, Ren Nikaido a pris la 2e place.",
-      "source": "Japan News Briefs (Nikkan Sports)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-22.html"
-    },
-    {
-      "emoji": "👑",
-      "categorie": "Société",
-      "titre": "Famille impériale : première hausse des dotations en 30 ans",
-      "resume": "Le conseil présidé par la Première ministre Takaichi a approuvé une hausse de 3,4 % des fonds privés de l'Empereur et de ses proches, portés à 335 millions de yens par an. La loi sera révisée à la prochaine session de la Diète.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59319"
-    },
-    {
-      "emoji": "💴",
-      "categorie": "Économie",
-      "titre": "Shunto 2027 : Takaichi réclame des hausses de salaires",
-      "resume": "Face au syndicat Rengo et au patronat, la Première ministre a demandé des augmentations de salaire de base supérieures à l'inflation, en insistant sur la marge de manœuvre des PME.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59327"
-    },
-    {
-      "emoji": "🦀",
+      "emoji": "🌕",
       "categorie": "Science",
-      "titre": "Kanazawa : des écoliers construisent des robots-crabes",
-      "resume": "Vingt-quatre élèves d'Ishikawa ont conçu des robots inspirés du crabe des neiges local et passé des épreuves de qualification. Les meilleures équipes iront à un concours national à Fukui en mars.",
-      "source": "Japan News Briefs (Ishikawa TV / FNN)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-22.html"
+      "titre": "Lune : SLIM aurait trouvé une roche venue du manteau",
+      "resume": "Près du cratère Shioli, une roche surnommée « Dalmatien » contient de gros amas d'olivine. Selon une étude parue dans Science, il s'agirait de matériau du manteau lunaire remonté par un impact, une première.",
+      "source": "New Space Economy",
+      "url": "https://newspaceeconomy.ca/2026/12/22/slim-lunar-mantle-rock-dalmatian-shioli-crater/"
     },
     {
-      "emoji": "🐑",
+      "emoji": "🏯",
       "categorie": "Culture",
-      "titre": "Okayama : un mouton géant en jonc pour l'année 2027",
-      "resume": "À Hayashima, un sanctuaire prépare l'année du Mouton avec une plaque votive de 2,7 m dont la toison est faite de jonc, une plante autrefois cultivée sur place. Elle sera illuminée le 31 décembre et du 1er au 3 janvier.",
-      "source": "Japan News Briefs (OHK / FNN)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-22.html"
+      "titre": "Le château de Hikone candidat au patrimoine mondial",
+      "resume": "Le gouvernement a validé le 22 décembre la candidature de ce château de 1622 au bord du lac Biwa, l'un des cinq donjons classés Trésor national. Le dossier part à l'UNESCO d'ici février, pour une inscription visée en 2028.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151818.php"
+    },
+    {
+      "emoji": "🚁",
+      "categorie": "Tourisme",
+      "titre": "Mont Fuji : les secours en hélico hors saison deviendront payants",
+      "resume": "Yamanashi prévoit de facturer 10 300 yens par tranche de cinq minutes de vol aux grimpeurs secourus hors saison, avec plan d'ascension et assurance obligatoires. Shizuoka étudie une mesure similaire.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151828.php"
+    },
+    {
+      "emoji": "🏡",
+      "categorie": "Société",
+      "titre": "Futaba : des habitants autorisés à revenir après 15 ans",
+      "resume": "L'ordre d'évacuation a été levé le 21 décembre pour deux quartiers de Futaba, près de la centrale de Fukushima Daiichi : 113 hectares et 146 habitants concernés, une première dans ces zones de retour désignées.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151805.php"
+    },
+    {
+      "emoji": "🐒",
+      "categorie": "Insolite",
+      "titre": "Un singe en balade dans les rues de Yokohama",
+      "resume": "Un singe a été filmé en train d'éplucher une mandarine sur un mur à Konan, puis un autre marchant sur une ligne électrique sous la neige à Hodogaya. La ville demande de ne pas s'en approcher.",
+      "source": "News On Japan (FNN)",
+      "url": "https://newsonjapan.com/article/151807.php"
+    },
+    {
+      "emoji": "🖌️",
+      "categorie": "Culture",
+      "titre": "Le « yojijukugo » de l'année inspiré par Ormuz",
+      "resume": "Le concours d'expressions en quatre kanji de Sumitomo Life, record avec 27 000 envois, a couronné un jeu de mots sur le blocage du détroit d'Ormuz. Des lycéens d'Osaka l'ont dévoilé en calligraphie géante.",
+      "source": "News On Japan (TV Osaka)",
+      "url": "https://newsonjapan.com/article/151827.php"
     }
   ]
 }
