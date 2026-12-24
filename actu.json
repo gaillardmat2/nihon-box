@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-23",
-  "maj": "2026-12-23T07:05:00+01:00",
+  "date": "2026-12-24",
+  "maj": "2026-12-24T06:45:00+01:00",
   "actus": [
-    {
-      "emoji": "🌕",
-      "categorie": "Science",
-      "titre": "Lune : SLIM aurait trouvé une roche venue du manteau",
-      "resume": "Près du cratère Shioli, une roche surnommée « Dalmatien » contient de gros amas d'olivine. Selon une étude parue dans Science, il s'agirait de matériau du manteau lunaire remonté par un impact, une première.",
-      "source": "New Space Economy",
-      "url": "https://newspaceeconomy.ca/2026/12/22/slim-lunar-mantle-rock-dalmatian-shioli-crater/"
-    },
     {
       "emoji": "🏯",
       "categorie": "Culture",
       "titre": "Le château de Hikone candidat au patrimoine mondial",
-      "resume": "Le gouvernement a validé le 22 décembre la candidature de ce château de 1622 au bord du lac Biwa, l'un des cinq donjons classés Trésor national. Le dossier part à l'UNESCO d'ici février, pour une inscription visée en 2028.",
+      "resume": "Le 22 décembre, le gouvernement a approuvé la candidature du château de Hikone (préfecture de Shiga) à l'UNESCO, avec l'objectif d'une inscription en 2028.",
       "source": "News On Japan",
       "url": "https://newsonjapan.com/article/151818.php"
     },
     {
-      "emoji": "🚁",
+      "emoji": "🗻",
       "categorie": "Tourisme",
-      "titre": "Mont Fuji : les secours en hélico hors saison deviendront payants",
-      "resume": "Yamanashi prévoit de facturer 10 300 yens par tranche de cinq minutes de vol aux grimpeurs secourus hors saison, avec plan d'ascension et assurance obligatoires. Shizuoka étudie une mesure similaire.",
+      "titre": "Mont Fuji : les secours en hélicoptère deviendront payants",
+      "resume": "Yamanashi prévoit de facturer 10 300 yens par tranche de cinq minutes de vol aux grimpeurs secourus par ses hélicoptères, après des accidents survenus hors saison d'ascension.",
       "source": "News On Japan",
       "url": "https://newsonjapan.com/article/151828.php"
     },
     {
-      "emoji": "🏡",
-      "categorie": "Société",
-      "titre": "Futaba : des habitants autorisés à revenir après 15 ans",
-      "resume": "L'ordre d'évacuation a été levé le 21 décembre pour deux quartiers de Futaba, près de la centrale de Fukushima Daiichi : 113 hectares et 146 habitants concernés, une première dans ces zones de retour désignées.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151805.php"
+      "emoji": "⚽",
+      "categorie": "Sport",
+      "titre": "Coupe de l'Impératrice : un vainqueur inédit le 1er janvier",
+      "resume": "La finale du foot féminin oppose Mynavi Sendai, jamais finaliste, à Albirex Niigata Ladies, battues cinq fois à ce stade. Le match se joue le matin du Nouvel An à Tokyo.",
+      "source": "JAPAN.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-empress-cup-womens-football-sendai-niigata-final-2026.html"
     },
     {
-      "emoji": "🐒",
+      "emoji": "🔦",
+      "categorie": "Science",
+      "titre": "Un drone vole 12 heures grâce à un laser",
+      "resume": "Une start-up tokyoïte a alimenté par laser un drone en vol à plus de 100 m dans un tunnel de Chichibu : 12 heures de vol avec une batterie de 90 secondes. Prochaine étape : un essai en extérieur.",
+      "source": "JAPAN.co.jp",
+      "url": "https://japan.co.jp/e/news-2026-12-23.html"
+    },
+    {
+      "emoji": "🍋",
       "categorie": "Insolite",
-      "titre": "Un singe en balade dans les rues de Yokohama",
-      "resume": "Un singe a été filmé en train d'éplucher une mandarine sur un mur à Konan, puis un autre marchant sur une ligne électrique sous la neige à Hodogaya. La ville demande de ne pas s'en approcher.",
-      "source": "News On Japan (FNN)",
-      "url": "https://newsonjapan.com/article/151807.php"
+      "titre": "30 ans de bains au yuzu pour les capybaras d'Izu",
+      "resume": "Le zoo Izu Shaboten fête trois décennies de bains chauds hivernaux pour ses capybaras ; le bain au yuzu du solstice y a été ajouté il y a 14 hivers.",
+      "source": "JAPAN.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-izu-shaboten-zoo-capybara-yuzu-bath-30-anniversary-2026.html"
     },
     {
-      "emoji": "🖌️",
-      "categorie": "Culture",
-      "titre": "Le « yojijukugo » de l'année inspiré par Ormuz",
-      "resume": "Le concours d'expressions en quatre kanji de Sumitomo Life, record avec 27 000 envois, a couronné un jeu de mots sur le blocage du détroit d'Ormuz. Des lycéens d'Osaka l'ont dévoilé en calligraphie géante.",
-      "source": "News On Japan (TV Osaka)",
-      "url": "https://newsonjapan.com/article/151827.php"
+      "emoji": "💴",
+      "categorie": "Économie",
+      "titre": "Budget record de 151 000 milliards de yens pour 2027",
+      "resume": "Le budget de l'exercice 2027 du Japon devrait atteindre le niveau inédit de 151 000 milliards de yens.",
+      "source": "Nippon.com",
+      "url": "https://www.nippon.com/en/articles/-/59443"
     }
   ]
 }
