@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-24",
-  "maj": "2026-12-24T06:45:00+01:00",
+  "date": "2026-12-25",
+  "maj": "2026-12-25T07:15:00+01:00",
   "actus": [
     {
-      "emoji": "🏯",
+      "emoji": "🐛",
       "categorie": "Culture",
-      "titre": "Le château de Hikone candidat au patrimoine mondial",
-      "resume": "Le 22 décembre, le gouvernement a approuvé la candidature du château de Hikone (préfecture de Shiga) à l'UNESCO, avec l'objectif d'une inscription en 2028.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151818.php"
+      "titre": "Ghibli Park dévoile sa future zone Nausicaä",
+      "resume": "Le parc Ghibli d'Aichi a montré les premiers croquis d'un espace Nausicaä (Ômu, forêt toxique), qui reprendra aussi des passages propres au manga. Ouverture au plus tôt au printemps 2030.",
+      "source": "SoraNews24",
+      "url": "https://soranews24.com/2026/12/25/ghibli-theme-park-reveals-nausicaa-of-the-valley-of-the-wind-expansion-will-go-beyond-the-anime/"
     },
     {
-      "emoji": "🗻",
-      "categorie": "Tourisme",
-      "titre": "Mont Fuji : les secours en hélicoptère deviendront payants",
-      "resume": "Yamanashi prévoit de facturer 10 300 yens par tranche de cinq minutes de vol aux grimpeurs secourus par ses hélicoptères, après des accidents survenus hors saison d'ascension.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151828.php"
-    },
-    {
-      "emoji": "⚽",
+      "emoji": "⛸️",
       "categorie": "Sport",
-      "titre": "Coupe de l'Impératrice : un vainqueur inédit le 1er janvier",
-      "resume": "La finale du foot féminin oppose Mynavi Sendai, jamais finaliste, à Albirex Niigata Ladies, battues cinq fois à ce stade. Le match se joue le matin du Nouvel An à Tokyo.",
-      "source": "JAPAN.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-empress-cup-womens-football-sendai-niigata-final-2026.html"
+      "titre": "Patinage, ekiden, sumo : le marathon sportif des fêtes",
+      "resume": "Les championnats du Japon de patinage artistique se tiennent à Kadoma (Osaka) du 24 au 27 décembre, avant l'Arima Kinen, l'ekiden de Hakone les 2 et 3 janvier et le basho de janvier dès le 10.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151835.php"
     },
     {
-      "emoji": "🔦",
-      "categorie": "Science",
-      "titre": "Un drone vole 12 heures grâce à un laser",
-      "resume": "Une start-up tokyoïte a alimenté par laser un drone en vol à plus de 100 m dans un tunnel de Chichibu : 12 heures de vol avec une batterie de 90 secondes. Prochaine étape : un essai en extérieur.",
-      "source": "JAPAN.co.jp",
-      "url": "https://japan.co.jp/e/news-2026-12-23.html"
+      "emoji": "❄️",
+      "categorie": "Tourisme",
+      "titre": "Fortes chutes de neige attendues pour les fêtes",
+      "resume": "L'Agence météorologique annonce la vague de froid la plus intense de l'hiver les 26 et 27 décembre, puis à nouveau au Nouvel An, avec jusqu'à 70 cm de neige en 24 h dans le Kinki. Prudence sur les routes.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151842.php"
     },
     {
-      "emoji": "🍋",
+      "emoji": "📵",
+      "categorie": "Société",
+      "titre": "Sakaide interdit de téléphoner devant les distributeurs",
+      "resume": "Pour contrer les escroqueries par téléphone, la ville de Sakaide (Kagawa) a voté à l'unanimité un règlement, sans sanction, qui proscrit les appels aux distributeurs de billets à partir du 1er janvier.",
+      "source": "SoraNews24",
+      "url": "https://soranews24.com/2026/12/24/japanese-city-bans-talking-on-mobile-phones-while-using-atms/"
+    },
+    {
+      "emoji": "🐟",
       "categorie": "Insolite",
-      "titre": "30 ans de bains au yuzu pour les capybaras d'Izu",
-      "resume": "Le zoo Izu Shaboten fête trois décennies de bains chauds hivernaux pour ses capybaras ; le bain au yuzu du solstice y a été ajouté il y a 14 hivers.",
-      "source": "JAPAN.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-izu-shaboten-zoo-capybara-yuzu-bath-30-anniversary-2026.html"
+      "titre": "Des taiyaki cuits sur place chez 7-Eleven",
+      "resume": "Dès le 29 décembre, les 7-Eleven équipés d'un four Seven Cafe Bakery prépareront eux-mêmes taiyaki à l'anko (186 yens) et brochettes de dango, une première pour la chaîne.",
+      "source": "SoraNews24",
+      "url": "https://soranews24.com/2026/12/24/7-eleven-japan-is-going-to-start-baking-its-own-japanese-sweets-in-store/"
     },
     {
-      "emoji": "💴",
-      "categorie": "Économie",
-      "titre": "Budget record de 151 000 milliards de yens pour 2027",
-      "resume": "Le budget de l'exercice 2027 du Japon devrait atteindre le niveau inédit de 151 000 milliards de yens.",
-      "source": "Nippon.com",
-      "url": "https://www.nippon.com/en/articles/-/59443"
+      "emoji": "🏛️",
+      "categorie": "Politique",
+      "titre": "La Chambre basse perdra 31 sièges",
+      "resume": "Adoptée le 23 décembre, une loi réduit la proportionnelle de 31 sièges : la Chambre des représentants passera de 465 à 434 membres, et les blocs Chûgoku et Shikoku fusionnent.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151830.php"
     }
   ]
 }
