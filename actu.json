@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-25",
-  "maj": "2026-12-25T07:15:00+01:00",
+  "date": "2026-12-26",
+  "maj": "2026-12-26T06:50:00+01:00",
   "actus": [
     {
-      "emoji": "🐛",
+      "emoji": "🧸",
       "categorie": "Culture",
-      "titre": "Ghibli Park dévoile sa future zone Nausicaä",
-      "resume": "Le parc Ghibli d'Aichi a montré les premiers croquis d'un espace Nausicaä (Ômu, forêt toxique), qui reprendra aussi des passages propres au manga. Ouverture au plus tôt au printemps 2030.",
-      "source": "SoraNews24",
-      "url": "https://soranews24.com/2026/12/25/ghibli-theme-park-reveals-nausicaa-of-the-valley-of-the-wind-expansion-will-go-beyond-the-anime/"
+      "titre": "Chiikawa, mojojojo : les personnages qui font 2026",
+      "resume": "Le palmarès de fin d'année de Nikkei Entertainment sacre le patron de Spiral Cute « faiseur de tubes » de l'année et repère la marque de peluches mojojojo comme prochaine vague kawaii.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151848.php"
     },
     {
-      "emoji": "⛸️",
+      "emoji": "🏸",
       "categorie": "Sport",
-      "titre": "Patinage, ekiden, sumo : le marathon sportif des fêtes",
-      "resume": "Les championnats du Japon de patinage artistique se tiennent à Kadoma (Osaka) du 24 au 27 décembre, avant l'Arima Kinen, l'ekiden de Hakone les 2 et 3 janvier et le basho de janvier dès le 10.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151835.php"
+      "titre": "Championnats du Japon de badminton : sets en 15 points",
+      "resume": "Les championnats nationaux ont débuté à la Keio Arena Tokyo avec un format inédit : matchs en deux sets gagnants de 15 points (plafond à 21). Finales le 30 décembre.",
+      "source": "Japan News Briefs (japan.co.jp)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-25.html"
     },
     {
-      "emoji": "❄️",
+      "emoji": "🚀",
+      "categorie": "Science",
+      "titre": "La JAXA fixe au 27 février le 12e vol de la fusée H3",
+      "resume": "L'agence spatiale japonaise a annoncé une fenêtre de lancement au 27 février 2027 pour le vol n°12 de son lanceur lourd H3.",
+      "source": "Japan News Briefs (japan.co.jp)",
+      "url": "https://japan.co.jp/e/reports/briefs-2026-12-26.html"
+    },
+    {
+      "emoji": "🏯",
       "categorie": "Tourisme",
-      "titre": "Fortes chutes de neige attendues pour les fêtes",
-      "resume": "L'Agence météorologique annonce la vague de froid la plus intense de l'hiver les 26 et 27 décembre, puis à nouveau au Nouvel An, avec jusqu'à 70 cm de neige en 24 h dans le Kinki. Prudence sur les routes.",
+      "titre": "Le château de Hikone candidat au patrimoine mondial",
+      "resume": "Le gouvernement a validé la candidature à l'UNESCO de ce château achevé en 1622, l'un des cinq dont le donjon est Trésor national. Dossier dû le 1er février, inscription visée en 2028.",
       "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151842.php"
+      "url": "https://newsonjapan.com/article/151818.php"
     },
     {
-      "emoji": "📵",
+      "emoji": "🍸",
       "categorie": "Société",
-      "titre": "Sakaide interdit de téléphoner devant les distributeurs",
-      "resume": "Pour contrer les escroqueries par téléphone, la ville de Sakaide (Kagawa) a voté à l'unanimité un règlement, sans sanction, qui proscrit les appels aux distributeurs de billets à partir du 1er janvier.",
-      "source": "SoraNews24",
-      "url": "https://soranews24.com/2026/12/24/japanese-city-bans-talking-on-mobile-phones-while-using-atms/"
-    },
-    {
-      "emoji": "🐟",
-      "categorie": "Insolite",
-      "titre": "Des taiyaki cuits sur place chez 7-Eleven",
-      "resume": "Dès le 29 décembre, les 7-Eleven équipés d'un four Seven Cafe Bakery prépareront eux-mêmes taiyaki à l'anko (186 yens) et brochettes de dango, une première pour la chaîne.",
-      "source": "SoraNews24",
-      "url": "https://soranews24.com/2026/12/24/7-eleven-japan-is-going-to-start-baking-its-own-japanese-sweets-in-store/"
-    },
-    {
-      "emoji": "🏛️",
-      "categorie": "Politique",
-      "titre": "La Chambre basse perdra 31 sièges",
-      "resume": "Adoptée le 23 décembre, une loi réduit la proportionnelle de 31 sièges : la Chambre des représentants passera de 465 à 434 membres, et les blocs Chûgoku et Shikoku fusionnent.",
+      "titre": "Kabukicho : les plaintes de touristes arnaqués triplent",
+      "resume": "La police de Shinjuku a reçu environ 280 plaintes d'étrangers pour additions abusives d'ici fin novembre, trois fois plus qu'en 2025, et a créé une unité d'une vingtaine d'agents.",
       "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151830.php"
+      "url": "https://newsonjapan.com/article/151833.php"
+    },
+    {
+      "emoji": "💴",
+      "categorie": "Économie",
+      "titre": "Un budget record de 151,7 billions de yens",
+      "resume": "Le gouvernement a adopté son projet de budget pour l'exercice 2027, le plus élevé de son histoire, tandis que le Nikkei reculait de 0,61 % à 60 245 points.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151851.php"
     }
   ]
 }
