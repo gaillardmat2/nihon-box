@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-26",
-  "maj": "2026-12-26T06:50:00+01:00",
+  "date": "2026-12-27",
+  "maj": "2026-12-27T06:47:00+01:00",
   "actus": [
     {
-      "emoji": "🧸",
-      "categorie": "Culture",
-      "titre": "Chiikawa, mojojojo : les personnages qui font 2026",
-      "resume": "Le palmarès de fin d'année de Nikkei Entertainment sacre le patron de Spiral Cute « faiseur de tubes » de l'année et repère la marque de peluches mojojojo comme prochaine vague kawaii.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151848.php"
+      "emoji": "❄️",
+      "categorie": "Société",
+      "titre": "Tempête de neige : plus de 200 vols annulés",
+      "resume": "Samedi, JAL et ANA ont supprimé plus de 200 vols, surtout vers Hokkaido et Tottori. Des alertes au blizzard visent le nord et Daisen a reçu 40 cm de neige en six heures.",
+      "source": "Boursorama (AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/neige-au-japon-plus-de-200-vols-annules-facc2f541a75a2b4d0fc8fcd3edb6f20"
     },
     {
-      "emoji": "🏸",
+      "emoji": "⛸️",
       "categorie": "Sport",
-      "titre": "Championnats du Japon de badminton : sets en 15 points",
-      "resume": "Les championnats nationaux ont débuté à la Keio Arena Tokyo avec un format inédit : matchs en deux sets gagnants de 15 points (plafond à 21). Finales le 30 décembre.",
-      "source": "Japan News Briefs (japan.co.jp)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-25.html"
+      "titre": "Patinage, ekiden, rugby : le marathon sportif des fêtes",
+      "resume": "Après les championnats du Japon de patinage à Kadoma, place au rugby lycéen à Hanazono, à l'ekiden du Nouvel An à Maebashi le 1er janvier, puis au célèbre Hakone Ekiden les 2 et 3 janvier.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151835.php"
     },
     {
-      "emoji": "🚀",
+      "emoji": "🗻",
+      "categorie": "Tourisme",
+      "titre": "Mont Fuji : le sauvetage hors saison deviendra payant",
+      "resume": "Yamanashi veut facturer 10 300 yens par tranche de cinq minutes d'hélicoptère aux grimpeurs secourus hors saison. Assurance et plan d'ascension seraient aussi exigés au-delà de la 6e station.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151828.php"
+    },
+    {
+      "emoji": "🦅",
       "categorie": "Science",
-      "titre": "La JAXA fixe au 27 février le 12e vol de la fusée H3",
-      "resume": "L'agence spatiale japonaise a annoncé une fenêtre de lancement au 27 février 2027 pour le vol n°12 de son lanceur lourd H3.",
-      "source": "Japan News Briefs (japan.co.jp)",
-      "url": "https://japan.co.jp/e/reports/briefs-2026-12-26.html"
+      "titre": "Espèces rares : les promoteurs devront les protéger",
+      "resume": "Le ministère de l'Environnement veut obliger les chantiers (mines, éoliennes, solaire…) menaçant l'habitat d'environ 80 espèces, comme l'ibis nippon ou l'aigle royal, à prendre des mesures de protection.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59574"
     },
     {
       "emoji": "🏯",
-      "categorie": "Tourisme",
-      "titre": "Le château de Hikone candidat au patrimoine mondial",
-      "resume": "Le gouvernement a validé la candidature à l'UNESCO de ce château achevé en 1622, l'un des cinq dont le donjon est Trésor national. Dossier dû le 1er février, inscription visée en 2028.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151818.php"
-    },
-    {
-      "emoji": "🍸",
-      "categorie": "Société",
-      "titre": "Kabukicho : les plaintes de touristes arnaqués triplent",
-      "resume": "La police de Shinjuku a reçu environ 280 plaintes d'étrangers pour additions abusives d'ici fin novembre, trois fois plus qu'en 2025, et a créé une unité d'une vingtaine d'agents.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151833.php"
+      "categorie": "Culture",
+      "titre": "Akihito et Michiko absents des vœux du 2 janvier",
+      "resume": "Après avis médical, l'empereur émérite et son épouse ne paraîtront pas aux vœux publics du palais impérial, une première depuis 2019. Ils participeront à un événement le 1er janvier à leur résidence.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59555"
     },
     {
       "emoji": "💴",
       "categorie": "Économie",
-      "titre": "Un budget record de 151,7 billions de yens",
-      "resume": "Le gouvernement a adopté son projet de budget pour l'exercice 2027, le plus élevé de son histoire, tandis que le Nikkei reculait de 0,61 % à 60 245 points.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151851.php"
+      "titre": "Prime d'hiver record dans les grandes entreprises",
+      "resume": "Selon le Keidanren, la prime d'hiver moyenne grimpe de 4,49 % à environ 1,05 million de yens, un record depuis 1981. Cumulées, les primes d'été et d'hiver dépassent pour la première fois 2 millions de yens.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59576"
     }
   ]
 }
