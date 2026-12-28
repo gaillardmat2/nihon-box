@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-27",
-  "maj": "2026-12-27T06:47:00+01:00",
+  "date": "2026-12-28",
+  "maj": "2026-12-28T06:55:00+01:00",
   "actus": [
     {
-      "emoji": "❄️",
-      "categorie": "Société",
-      "titre": "Tempête de neige : plus de 200 vols annulés",
-      "resume": "Samedi, JAL et ANA ont supprimé plus de 200 vols, surtout vers Hokkaido et Tottori. Des alertes au blizzard visent le nord et Daisen a reçu 40 cm de neige en six heures.",
-      "source": "Boursorama (AFP)",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/neige-au-japon-plus-de-200-vols-annules-facc2f541a75a2b4d0fc8fcd3edb6f20"
-    },
-    {
-      "emoji": "⛸️",
+      "emoji": "🏇",
       "categorie": "Sport",
-      "titre": "Patinage, ekiden, rugby : le marathon sportif des fêtes",
-      "resume": "Après les championnats du Japon de patinage à Kadoma, place au rugby lycéen à Hanazono, à l'ekiden du Nouvel An à Maebashi le 1er janvier, puis au célèbre Hakone Ekiden les 2 et 3 janvier.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151835.php"
+      "titre": "Croix du Nord remporte l'Arima Kinen",
+      "resume": "Monté par Cristian Demuro, le poulain de 4 ans a gagné dimanche la 71e édition à Nakayama en 2'33\"0 sur 2 500 m, son 5e succès de Groupe 1 au Japon, empochant 500 millions de yens.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59605"
     },
     {
-      "emoji": "🗻",
+      "emoji": "🍸",
+      "categorie": "Culture",
+      "titre": "Des barmen japonais font connaître le shochu à l'étranger",
+      "resume": "À Londres et New York, des mixologues japonais imaginent des cocktails au shochu (jus de fruits, herbes, thé vert, hojicha) pour séduire un public qui connaît bien mieux le saké.",
+      "source": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59591"
+    },
+    {
+      "emoji": "⛩️",
+      "categorie": "Insolite",
+      "titre": "Pourquoi éviter les sanctuaires la nuit avant le Nouvel An",
+      "resume": "Un prêtre shinto conseille de ne pas s'y rendre le soir jusqu'à fin décembre : rien de surnaturel, les prêtres sont accaparés par la bénédiction des omamori vendus aux visiteurs du Nouvel An.",
+      "source": "SoraNews24",
+      "url": "https://soranews24.com/2026/12/26/chilling-warning-about-visiting-japanese-shrines-for-next-several-nights-has-reassuring-reason/"
+    },
+    {
+      "emoji": "🐛",
       "categorie": "Tourisme",
-      "titre": "Mont Fuji : le sauvetage hors saison deviendra payant",
-      "resume": "Yamanashi veut facturer 10 300 yens par tranche de cinq minutes d'hélicoptère aux grimpeurs secourus hors saison. Assurance et plan d'ascension seraient aussi exigés au-delà de la 6e station.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151828.php"
+      "titre": "Ghibli Park dévoile sa future zone Nausicaä",
+      "resume": "Premiers visuels de l'extension du parc d'Aichi : carapace d'Ohmu, forêt toxique et site du Dieu-Guerrier tiré du manga. Ouverture prévue au plus tôt au printemps 2030.",
+      "source": "SoraNews24",
+      "url": "https://soranews24.com/2026/12/25/ghibli-theme-park-reveals-nausicaa-of-the-valley-of-the-wind-expansion-will-go-beyond-the-anime/"
     },
     {
       "emoji": "🦅",
       "categorie": "Science",
-      "titre": "Espèces rares : les promoteurs devront les protéger",
-      "resume": "Le ministère de l'Environnement veut obliger les chantiers (mines, éoliennes, solaire…) menaçant l'habitat d'environ 80 espèces, comme l'ibis nippon ou l'aigle royal, à prendre des mesures de protection.",
+      "titre": "Les promoteurs devront protéger les espèces rares",
+      "resume": "Le ministère de l'Environnement veut imposer des mesures de protection aux projets (mines, éolien, solaire…) touchant l'habitat d'environ 80 espèces, dont l'ibis nippon et l'aigle royal.",
       "source": "Nippon.com (Jiji Press)",
       "url": "https://www.nippon.com/en/articles/-/59574"
     },
     {
-      "emoji": "🏯",
-      "categorie": "Culture",
-      "titre": "Akihito et Michiko absents des vœux du 2 janvier",
-      "resume": "Après avis médical, l'empereur émérite et son épouse ne paraîtront pas aux vœux publics du palais impérial, une première depuis 2019. Ils participeront à un événement le 1er janvier à leur résidence.",
+      "emoji": "🗳️",
+      "categorie": "Politique",
+      "titre": "Higashikokubaru redevient gouverneur de Miyazaki",
+      "resume": "L'ex-gouverneur indépendant, 69 ans, reprend le poste 16 ans après l'avoir quitté en battant le sortant Shunji Kono. Il promet de doubler le produit de la préfecture en dix ans.",
       "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59555"
-    },
-    {
-      "emoji": "💴",
-      "categorie": "Économie",
-      "titre": "Prime d'hiver record dans les grandes entreprises",
-      "resume": "Selon le Keidanren, la prime d'hiver moyenne grimpe de 4,49 % à environ 1,05 million de yens, un record depuis 1981. Cumulées, les primes d'été et d'hiver dépassent pour la première fois 2 millions de yens.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59576"
+      "url": "https://www.nippon.com/en/articles/-/59603"
     }
   ]
 }
