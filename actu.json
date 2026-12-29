@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-28",
-  "maj": "2026-12-28T06:55:00+01:00",
+  "date": "2026-12-29",
+  "maj": "2026-12-29T07:05:00+01:00",
   "actus": [
     {
-      "emoji": "🏇",
+      "emoji": "⛸️",
       "categorie": "Sport",
-      "titre": "Croix du Nord remporte l'Arima Kinen",
-      "resume": "Monté par Cristian Demuro, le poulain de 4 ans a gagné dimanche la 71e édition à Nakayama en 2'33\"0 sur 2 500 m, son 5e succès de Groupe 1 au Japon, empochant 500 millions de yens.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59605"
+      "titre": "Kao Miura sacré champion du Japon pour la première fois",
+      "resume": "À 21 ans, Kao Miura s'offre son premier titre national avec 294,39 points malgré une chute en libre, devant le jeune Rio Nakata et Sun Sato. Il ira aux Mondiaux de Tampere en mars.",
+      "source": "Sport24",
+      "url": "https://sport24.ru/figureskating/news-908521-kao-miura-vpervyye-stal-chempionom-yaponii"
     },
     {
-      "emoji": "🍸",
-      "categorie": "Culture",
-      "titre": "Des barmen japonais font connaître le shochu à l'étranger",
-      "resume": "À Londres et New York, des mixologues japonais imaginent des cocktails au shochu (jus de fruits, herbes, thé vert, hojicha) pour séduire un public qui connaît bien mieux le saké.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59591"
+      "emoji": "🌨️",
+      "categorie": "Société",
+      "titre": "Une semaine de fortes neiges attendue dès le Nouvel An",
+      "resume": "L'Agence météorologique prévient que d'abondantes chutes de neige pourraient durer environ une semaine à partir du 1er janvier, surtout côté mer du Japon, et perturber les retours de vacances.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151877.php"
     },
     {
-      "emoji": "⛩️",
-      "categorie": "Insolite",
-      "titre": "Pourquoi éviter les sanctuaires la nuit avant le Nouvel An",
-      "resume": "Un prêtre shinto conseille de ne pas s'y rendre le soir jusqu'à fin décembre : rien de surnaturel, les prêtres sont accaparés par la bénédiction des omamori vendus aux visiteurs du Nouvel An.",
-      "source": "SoraNews24",
-      "url": "https://soranews24.com/2026/12/26/chilling-warning-about-visiting-japanese-shrines-for-next-several-nights-has-reassuring-reason/"
-    },
-    {
-      "emoji": "🐛",
+      "emoji": "🚶",
       "categorie": "Tourisme",
-      "titre": "Ghibli Park dévoile sa future zone Nausicaä",
-      "resume": "Premiers visuels de l'extension du parc d'Aichi : carapace d'Ohmu, forêt toxique et site du Dieu-Guerrier tiré du manga. Ouverture prévue au plus tôt au printemps 2030.",
-      "source": "SoraNews24",
-      "url": "https://soranews24.com/2026/12/25/ghibli-theme-park-reveals-nausicaa-of-the-valley-of-the-wind-expansion-will-go-beyond-the-anime/"
+      "titre": "Osaka veut un Midosuji sans voitures d'ici 2037",
+      "resume": "La grande avenue de 4,2 km entre Umeda et Namba deviendrait entièrement piétonne et cyclable pour son centenaire en 2037. Le trafic automobile y a déjà été réduit de moitié environ.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151864.php"
     },
     {
-      "emoji": "🦅",
+      "emoji": "🐑",
+      "categorie": "Culture",
+      "titre": "Le Musée national de Tokyo fête l'année du Mouton",
+      "resume": "Dès le 1er janvier et jusqu'au 31, une exposition du Honkan célèbre le signe de 2027, avec en vedette une statue de général céleste du XIIIe siècle venue du temple Joruri-ji de Kyoto.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-tokyo-national-museum-sheep-zodiac-new-year-2026.html"
+    },
+    {
+      "emoji": "🔬",
       "categorie": "Science",
-      "titre": "Les promoteurs devront protéger les espèces rares",
-      "resume": "Le ministère de l'Environnement veut imposer des mesures de protection aux projets (mines, éolien, solaire…) touchant l'habitat d'environ 80 espèces, dont l'ibis nippon et l'aigle royal.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59574"
+      "titre": "Des graines fluorescentes pour suivre les rongeurs à Madagascar",
+      "resume": "Des chercheurs de l'université de Kyoto ont marqué 330 graines d'un arbre malgache : grâce à des recherches nocturnes à la lumière noire, ils en ont retrouvé plus de 90 %, dont une majorité emportées par des rongeurs.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-kyoto-madagascar-rodents-fluorescent-seed-tracking-2026.html"
     },
     {
-      "emoji": "🗳️",
-      "categorie": "Politique",
-      "titre": "Higashikokubaru redevient gouverneur de Miyazaki",
-      "resume": "L'ex-gouverneur indépendant, 69 ans, reprend le poste 16 ans après l'avoir quitté en battant le sortant Shunji Kono. Il promet de doubler le produit de la préfecture en dix ans.",
-      "source": "Nippon.com (Jiji Press)",
-      "url": "https://www.nippon.com/en/articles/-/59603"
+      "emoji": "📱",
+      "categorie": "Insolite",
+      "titre": "« Dopagaki », le mot qui épingle les accros aux vidéos courtes",
+      "resume": "Ce terme en vogue en 2026, tiré de « dopamine », désigne ceux qui enchaînent les vidéos courtes. Un chercheur de l'université de Tohoku compare l'effet sur le cerveau à celui des jeux d'argent.",
+      "source": "News On Japan (NTV)",
+      "url": "https://newsonjapan.com/article/151880.php"
     }
   ]
 }
