@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-29",
-  "maj": "2026-12-29T06:52:00+01:00",
+  "date": "2026-12-30",
+  "maj": "2026-12-30T06:52:00+01:00",
   "actus": [
     {
-      "emoji": "⛸️",
+      "emoji": "🏇",
       "categorie": "Sport",
-      "titre": "Kao Miura sacré champion du Japon pour la première fois",
-      "resume": "À 21 ans, Kao Miura s'offre son premier titre national avec 294,39 points malgré une chute en libre, devant le jeune Rio Nakata et Sun Sato. Il ira aux Mondiaux de Tampere en mars.",
-      "source": "Sport24",
-      "url": "https://sport24.ru/figureskating/news-908521-kao-miura-vpervyye-stal-chempionom-yaponii"
+      "titre": "Arima Kinen : Croix du Nord s'impose d'une encolure",
+      "resume": "À Nakayama, Croix du Nord a devancé Basse Terre d'une courte encolure dans la grande course de fin d'année. Un doublé pour un même entraîneur, du jamais-vu depuis 45 ans.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-arima-kinen-croix-du-nord-basse-terre-2026.html"
     },
     {
-      "emoji": "🌨️",
+      "emoji": "🔔",
+      "categorie": "Tourisme",
+      "titre": "Joya no kane : les 17 moines du Chion-in prêts à sonner",
+      "resume": "Au temple Chion-in de Kyoto, 17 moines feront résonner la cloche géante pour le Nouvel An, avec un premier coup prévu à 22 h 20 le 31 décembre.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-kyoto-chionin-new-year-bell-17-monks-2026.html"
+    },
+    {
+      "emoji": "❄️",
       "categorie": "Société",
       "titre": "Une semaine de fortes neiges attendue dès le Nouvel An",
-      "resume": "L'Agence météorologique prévient que d'abondantes chutes de neige pourraient durer environ une semaine à partir du 1er janvier, surtout côté mer du Japon, et perturber les retours de vacances.",
+      "resume": "L'Agence météorologique prévient que de grosses chutes de neige pourraient durer environ une semaine à partir du 1er janvier, surtout côté mer du Japon. À Sapporo, le maximum tomberait à -4 °C le 2 janvier.",
       "source": "News On Japan",
       "url": "https://newsonjapan.com/article/151877.php"
     },
     {
-      "emoji": "🚶",
-      "categorie": "Tourisme",
-      "titre": "Osaka veut un Midosuji sans voitures d'ici 2037",
-      "resume": "La grande avenue de 4,2 km entre Umeda et Namba deviendrait entièrement piétonne et cyclable pour son centenaire en 2037. Le trafic automobile y a déjà été réduit de moitié environ.",
-      "source": "News On Japan",
-      "url": "https://newsonjapan.com/article/151864.php"
-    },
-    {
-      "emoji": "🐑",
+      "emoji": "🎌",
       "categorie": "Culture",
-      "titre": "Le Musée national de Tokyo fête l'année du Mouton",
-      "resume": "Dès le 1er janvier et jusqu'au 31, une exposition du Honkan célèbre le signe de 2027, avec en vedette une statue de général céleste du XIIIe siècle venue du temple Joruri-ji de Kyoto.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-tokyo-national-museum-sheep-zodiac-new-year-2026.html"
+      "titre": "Le programme JET fête ses 40 ans",
+      "resume": "Le programme JET, qui fait venir des jeunes étrangers au Japon, notamment comme assistants de langue dans les écoles, célèbre sa 40e année d'existence.",
+      "source": "Nippon.com",
+      "url": "https://www.nippon.com/en/articles/-/59634"
     },
     {
-      "emoji": "🔬",
+      "emoji": "🔭",
       "categorie": "Science",
-      "titre": "Des graines fluorescentes pour suivre les rongeurs à Madagascar",
-      "resume": "Des chercheurs de l'université de Kyoto ont marqué 330 graines d'un arbre malgache : grâce à des recherches nocturnes à la lumière noire, ils en ont retrouvé plus de 90 %, dont une majorité emportées par des rongeurs.",
+      "titre": "ALMA scrute 40 étoiles géantes en formation",
+      "resume": "Une étude menée avec le radiotélescope ALMA a passé en revue 40 étoiles massives en gestation dans le Petit Nuage de Magellan : toutes celles examinées présentent des flux de gaz.",
       "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-kyoto-madagascar-rodents-fluorescent-seed-tracking-2026.html"
+      "url": "https://japan.co.jp/e/reports/japan-alma-magellanic-clouds-protostars-gas-2026.html"
     },
     {
-      "emoji": "📱",
-      "categorie": "Insolite",
-      "titre": "« Dopagaki », le mot qui épingle les accros aux vidéos courtes",
-      "resume": "Ce terme en vogue en 2026, tiré de « dopamine », désigne ceux qui enchaînent les vidéos courtes. Un chercheur de l'université de Tohoku compare l'effet sur le cerveau à celui des jeux d'argent.",
-      "source": "News On Japan (NTV)",
-      "url": "https://newsonjapan.com/article/151880.php"
+      "emoji": "🏛️",
+      "categorie": "Politique",
+      "titre": "Emiko Takagai, nouvelle ministre de l'Éducation",
+      "resume": "Nommée après la démission de son prédécesseur pour une affaire de financement politique, Emiko Takagai a promis lors de sa première conférence de presse de redynamiser la recherche fondamentale.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151896.php"
     }
   ]
 }
