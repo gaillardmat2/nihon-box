@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-31",
-  "maj": "2026-12-31T06:51:00+01:00",
+  "date": "2027-01-01",
+  "maj": "2027-01-01T06:46:00+01:00",
   "actus": [
     {
-      "emoji": "🎤",
+      "emoji": "🔔",
       "categorie": "Culture",
-      "titre": "Kōhaku 77 : TM NETWORK de retour après 38 ans",
-      "resume": "Le grand concert du réveillon de la NHK réunit 42 artistes ce soir. TM NETWORK y revient pour la première fois en 38 ans, T.M.Revolution après 12 ans, et Ado signe sa deuxième participation.",
-      "source": "Toy People News",
-      "url": "https://www.toy-people.com/en/?p=116514"
+      "titre": "Le Japon entre en 2027 au son des cloches",
+      "resume": "À Kyoto, des moines ont fait résonner les cloches des temples et, à Tokyo, la foule a patienté pour le Joya no Kane : 108 coups censés purifier des désirs terrestres, avant la première visite au sanctuaire, le hatsumode.",
+      "source": "Euronews",
+      "url": "https://fr.euronews.com/video/2026/12/31/le-japon-accueille-2027-au-son-des-cloches-des-temples-bouddhistes"
     },
     {
-      "emoji": "🏉",
+      "emoji": "⚽",
       "categorie": "Sport",
-      "titre": "Hanazono : Iwami Chisuikan inscrit 183 points",
-      "resume": "Au tournoi national de rugby lycéen, Iwami Chisuikan a battu dès le premier tour les records du nombre de points et de l'écart au score. Le même centre a marqué sur les deux actions record.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-hanazono-iwami-chisuikan-29-tries-2026.html"
+      "titre": "Double finale de coupe au stade national ce 1er janvier",
+      "resume": "Pour la première fois depuis 15 ans, les finales des coupes de l'Impératrice (Sendai–Niigata) et de l'Empereur (Kashima–Gamba Osaka) se jouent le même jour au stade national de Tokyo.",
+      "source": "JAPAN.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-new-year-two-cup-finals-2027.html"
     },
     {
       "emoji": "🍜",
-      "categorie": "Société",
-      "titre": "Okinawa soba : 770 000 portions pour les fêtes",
-      "resume": "À Itoman, un fabricant de nouilles tourne jour et nuit pour expédier 770 000 portions de soba d'Okinawa, un plat sans sarrasin dont le nom avait failli être contesté il y a 50 ans.",
-      "source": "Japan.co.jp",
+      "categorie": "Insolite",
+      "titre": "Okinawa : 770 000 bols de soba… sans sarrasin",
+      "resume": "À Itoman, l'usine Sun Foods tourne 24 h/24 depuis le 26 décembre pour produire environ 770 000 portions d'Okinawa soba, une nouille 100 % blé dont le nom a dû être défendu face aux règles d'étiquetage.",
+      "source": "JAPAN.co.jp",
       "url": "https://japan.co.jp/e/reports/japan-itoman-okinawa-soba-new-year-2026.html"
     },
     {
-      "emoji": "⛩️",
-      "categorie": "Culture",
-      "titre": "Nachi : une corde sacrée de 26 m au-dessus de la cascade",
-      "resume": "Dans le Wakayama, cinq personnes ont monté une nouvelle corde sacrée de 26 mètres pour la tendre au sommet de la cascade de Nachi, en remplacement de celle utilisée lors de la fête du feu de juillet.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-wakayama-nachi-falls-sacred-rope-2026.html"
-    },
-    {
-      "emoji": "🌅",
+      "emoji": "🌊",
       "categorie": "Tourisme",
-      "titre": "Premier lever de soleil à Inubōsaki : gare au train",
-      "resume": "Au cap Inubōsaki, le soleil se lèvera à 6 h 46 le 1er janvier, mais le train ne part qu'à 7 h 19. La compagnie Chōshi Dentetsu prévient : faire la queue à 7 h risque d'être trop tard.",
-      "source": "Japan.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-choshi-inubosaki-first-sunrise-train-2026.html"
+      "titre": "Nouvelle corde sacrée au sommet des chutes de Nachi",
+      "resume": "Le 27 décembre, cinq personnes dont des prêtres ont tendu une shimenawa neuve de 26 m au bord des chutes de Nachi (133 m de haut), dans le Wakayama, illuminées la nuit du Nouvel An.",
+      "source": "JAPAN.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-wakayama-nachi-falls-sacred-rope-2026.html"
     },
     {
       "emoji": "🌠",
       "categorie": "Science",
-      "titre": "Quadrantides : rendez-vous vers 5 h le 4 janvier",
-      "resume": "Le pic de la première pluie d'étoiles filantes de l'année tombe à midi le 4 janvier, mais près de Tokyo le meilleur moment pour l'observer sera vers 5 h du matin, avec une Lune très fine.",
-      "source": "Japan.co.jp",
+      "titre": "Quadrantides : première pluie d'étoiles filantes le 4 janvier",
+      "resume": "L'observatoire national du Japon prévoit le pic vers midi le 4 janvier ; près de Tokyo, le meilleur moment sera vers 5 h du matin, avec 15 à 20 météores par heure sous un ciel bien noir.",
+      "source": "JAPAN.co.jp",
       "url": "https://japan.co.jp/e/reports/japan-quadrantids-january-4-meteors-2026.html"
+    },
+    {
+      "emoji": "🛒",
+      "categorie": "Économie",
+      "titre": "Commerce de détail : +2,2 % sur un an en novembre",
+      "resume": "Selon le ministère de l'Économie (METI), les ventes au détail ont atteint 13 645 milliards de yens en novembre, tandis que le commerce de gros bondissait de 11 %. Les drugstores progressent, les grands magasins reculent.",
+      "source": "JAPAN.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-november-retail-sales-wholesale-gap-2026.html"
     }
   ]
 }
