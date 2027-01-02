@@ -1,54 +1,54 @@
 {
-  "date": "2027-01-01",
-  "maj": "2027-01-01T06:46:00+01:00",
+  "date": "2027-01-02",
+  "maj": "2027-01-02T07:05:00+01:00",
   "actus": [
     {
-      "emoji": "🔔",
-      "categorie": "Culture",
-      "titre": "Le Japon entre en 2027 au son des cloches",
-      "resume": "À Kyoto, des moines ont fait résonner les cloches des temples et, à Tokyo, la foule a patienté pour le Joya no Kane : 108 coups censés purifier des désirs terrestres, avant la première visite au sanctuaire, le hatsumode.",
-      "source": "Euronews",
-      "url": "https://fr.euronews.com/video/2026/12/31/le-japon-accueille-2027-au-son-des-cloches-des-temples-bouddhistes"
-    },
-    {
-      "emoji": "⚽",
+      "emoji": "🏃",
       "categorie": "Sport",
-      "titre": "Double finale de coupe au stade national ce 1er janvier",
-      "resume": "Pour la première fois depuis 15 ans, les finales des coupes de l'Impératrice (Sendai–Niigata) et de l'Empereur (Kashima–Gamba Osaka) se jouent le même jour au stade national de Tokyo.",
-      "source": "JAPAN.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-new-year-two-cup-finals-2027.html"
+      "titre": "Hakone Ekiden : Waseda remporte l'aller, 19 ans après",
+      "resume": "Lors de la première journée du célèbre relais universitaire, Waseda s'impose sur le trajet aller en 5 h 29 min 30 s grâce à une remontée dans la 5e section, en montagne. Chuo (2e) et Kokugakuin (3e) suivent ; le retour se court le 3 janvier.",
+      "source": "Kiiro Picks",
+      "url": "https://kiiropicks.com/archives/15664"
     },
     {
-      "emoji": "🍜",
-      "categorie": "Insolite",
-      "titre": "Okinawa : 770 000 bols de soba… sans sarrasin",
-      "resume": "À Itoman, l'usine Sun Foods tourne 24 h/24 depuis le 26 décembre pour produire environ 770 000 portions d'Okinawa soba, une nouille 100 % blé dont le nom a dû être défendu face aux règles d'étiquetage.",
-      "source": "JAPAN.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-itoman-okinawa-soba-new-year-2026.html"
+      "emoji": "🏯",
+      "categorie": "Société",
+      "titre": "Vœux de Nouvel An de l'empereur au palais impérial",
+      "resume": "Comme chaque 2 janvier, le public a été admis au palais impérial de Tokyo : plus de 13 000 personnes ont franchi le pont Nijubashi dès 9 h 30. L'empereur Naruhito a dit prier pour le bonheur des Japonais et des peuples du monde.",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270102de00359"
     },
     {
-      "emoji": "🌊",
-      "categorie": "Tourisme",
-      "titre": "Nouvelle corde sacrée au sommet des chutes de Nachi",
-      "resume": "Le 27 décembre, cinq personnes dont des prêtres ont tendu une shimenawa neuve de 26 m au bord des chutes de Nachi (133 m de haut), dans le Wakayama, illuminées la nuit du Nouvel An.",
-      "source": "JAPAN.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-wakayama-nachi-falls-sacred-rope-2026.html"
+      "emoji": "❄️",
+      "categorie": "Société",
+      "titre": "Tempête de neige sur les retours du Nouvel An",
+      "resume": "Le pic de l'épisode neigeux est attendu ce samedi : jusqu'à 70 cm de neige fraîche en montagne du Hokuriku au Tohoku, avec risque de blizzard. Plusieurs autoroutes sont fermées et des vols et trains ont été annulés.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151903.php"
     },
     {
-      "emoji": "🌠",
+      "emoji": "⛵",
+      "categorie": "Culture",
+      "titre": "Fukushima : la flotte du Nouvel An sort du port d'Ukedo",
+      "resume": "À Namie, une trentaine de bateaux de pêche pavoisés étaient attendus ce 2 janvier pour la cérémonie de première sortie en mer. Ce rituel, interrompu après le tsunami de 2011, n'a repris qu'en 2018.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-ukedo-first-fleet-2027.html"
+    },
+    {
+      "emoji": "⚛️",
       "categorie": "Science",
-      "titre": "Quadrantides : première pluie d'étoiles filantes le 4 janvier",
-      "resume": "L'observatoire national du Japon prévoit le pic vers midi le 4 janvier ; près de Tokyo, le meilleur moment sera vers 5 h du matin, avec 15 à 20 météores par heure sous un ciel bien noir.",
-      "source": "JAPAN.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-quadrantids-january-4-meteors-2026.html"
+      "titre": "Kyoto photographie un atome unique sans le perdre",
+      "resume": "Des chercheurs de l'université de Kyoto ont mis au point une imagerie d'atomes d'ytterbium piégés par laser en 17,6 microsecondes, en les chauffant moins : un pas utile pour les ordinateurs quantiques à atomes neutres.",
+      "source": "Japan.co.jp",
+      "url": "https://japan.co.jp/e/reports/japan-kyoto-ytterbium-imaging-2027.html"
     },
     {
-      "emoji": "🛒",
+      "emoji": "📈",
       "categorie": "Économie",
-      "titre": "Commerce de détail : +2,2 % sur un an en novembre",
-      "resume": "Selon le ministère de l'Économie (METI), les ventes au détail ont atteint 13 645 milliards de yens en novembre, tandis que le commerce de gros bondissait de 11 %. Les drugstores progressent, les grands magasins reculent.",
-      "source": "JAPAN.co.jp",
-      "url": "https://japan.co.jp/e/reports/japan-november-retail-sales-wholesale-gap-2026.html"
+      "titre": "Le Nikkei finit 2026 sur un record, en hausse de 21 %",
+      "resume": "Pour la dernière séance de l'année, l'indice de la Bourse de Tokyo a clôturé à 61 060 yens, son plus haut niveau de fin d'année. Il signe une quatrième année de hausse consécutive ; les cotations reprennent le 4 janvier.",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151901.php"
     }
   ]
 }
